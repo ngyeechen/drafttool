@@ -1,0 +1,5011 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-03-24T14:30:15Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/55342525",
+        "addr:city": "Clacton-on-Sea",
+        "addr:postcode": "CO15 4QH",
+        "addr:street": "Ravensdale",
+        "amenity": "car_wash",
+        "building": "yes",
+        "name": "Ravensdale Car Valeting Centre",
+        "source:building": "bing"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.155929,
+              51.8063917
+            ],
+            [
+              1.1559321,
+              51.8063182
+            ],
+            [
+              1.1560852,
+              51.8063207
+            ],
+            [
+              1.1560821,
+              51.8063942
+            ],
+            [
+              1.155929,
+              51.8063917
+            ]
+          ]
+        ]
+      },
+      "id": "way/55342525"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/73029548",
+        "addr:city": "Clacton-on-Sea",
+        "addr:housenumber": "44",
+        "addr:postcode": "CO15 6QE",
+        "addr:street": "Carnarvon Road",
+        "amenity": "car_wash",
+        "building": "retail",
+        "name": "Clacton hand car wash and valeting centre",
+        "opening_hours": "Mo-Su 07:30-19:00",
+        "self_service": "no",
+        "source:building": "survey"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.1546524,
+              51.7926631
+            ],
+            [
+              1.1547647,
+              51.7925548
+            ],
+            [
+              1.1549988,
+              51.7926476
+            ],
+            [
+              1.1548865,
+              51.7927559
+            ],
+            [
+              1.1546524,
+              51.7926631
+            ]
+          ]
+        ]
+      },
+      "id": "way/73029548"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/82496988",
+        "building": "yes",
+        "name": "Edgbaston Valeting Co",
+        "source": "visual survey; OS_OpenData_StreetView"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.8920625,
+              52.4541915
+            ],
+            [
+              -1.8921289,
+              52.4540446
+            ],
+            [
+              -1.8920255,
+              52.4540272
+            ],
+            [
+              -1.8919591,
+              52.4541742
+            ],
+            [
+              -1.8920625,
+              52.4541915
+            ]
+          ]
+        ]
+      },
+      "id": "way/82496988"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/104640146",
+        "addr:city": "Pontypridd",
+        "addr:postcode": "CF37 5BB",
+        "addr:street": "Cardiff Road",
+        "amenity": "car_wash",
+        "building": "yes",
+        "name": "Adam's Valeting Centre & Hand Car Wash",
+        "opening_hours": "Mo-Su 08:00-18:00",
+        "ref:GB:uprn": "10090842124",
+        "source": "Bing;survey"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -3.2996408,
+              51.578866
+            ],
+            [
+              -3.2995858,
+              51.5790029
+            ],
+            [
+              -3.2996636,
+              51.579015
+            ],
+            [
+              -3.2996424,
+              51.5790677
+            ],
+            [
+              -3.2997614,
+              51.5790862
+            ],
+            [
+              -3.2998376,
+              51.5788966
+            ],
+            [
+              -3.2996408,
+              51.578866
+            ]
+          ]
+        ]
+      },
+      "id": "way/104640146"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/114253113",
+        "addr:city": "Hatson, Kirkwall",
+        "addr:housenumber": "Store 6",
+        "addr:postcode": "KW15 1GR",
+        "addr:street": "Scott's Road",
+        "amenity": "car_wash",
+        "building": "yes",
+        "name": "EJA Valeting and Detailing",
+        "source": "OS_OpenData_StreetView"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.9751888,
+              58.98733
+            ],
+            [
+              -2.9751957,
+              58.987259
+            ],
+            [
+              -2.9750619,
+              58.9872555
+            ],
+            [
+              -2.975057,
+              58.9873053
+            ],
+            [
+              -2.9750549,
+              58.9873265
+            ],
+            [
+              -2.9751888,
+              58.98733
+            ]
+          ]
+        ]
+      },
+      "id": "way/114253113"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/116033415",
+        "amenity": "car_wash",
+        "automated": "no",
+        "building": "yes",
+        "name": "Bedford Valeting Center",
+        "opening_hours": "Mo-Sa 08:00-18:00; Su 09:00-18:00",
+        "self_service": "no",
+        "source": "Bing"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.4721292,
+              52.1383654
+            ],
+            [
+              -0.4721884,
+              52.1383079
+            ],
+            [
+              -0.4721184,
+              52.1382808
+            ],
+            [
+              -0.4721622,
+              52.1382382
+            ],
+            [
+              -0.4720843,
+              52.138208
+            ],
+            [
+              -0.4720003,
+              52.1382897
+            ],
+            [
+              -0.4720746,
+              52.1383186
+            ],
+            [
+              -0.4720557,
+              52.138337
+            ],
+            [
+              -0.4721292,
+              52.1383654
+            ]
+          ]
+        ]
+      },
+      "id": "way/116033415"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/138758994",
+        "amenity": "car_wash",
+        "name": "Stafford Hand Wash & Valeting Centre"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.1290272,
+              52.8255273
+            ],
+            [
+              -2.1296719,
+              52.8254554
+            ],
+            [
+              -2.1296026,
+              52.8252282
+            ],
+            [
+              -2.1289579,
+              52.8253001
+            ],
+            [
+              -2.1290272,
+              52.8255273
+            ]
+          ]
+        ]
+      },
+      "id": "way/138758994"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/143749129",
+        "addr:city": "Birmingham",
+        "addr:postcode": "B23 7NA",
+        "addr:street": "Hunton Hill",
+        "building": "yes",
+        "name": "Elite Valeting Centre",
+        "ref:GB:uprn": "100071387034"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.8507687,
+              52.5147972
+            ],
+            [
+              -1.8508155,
+              52.5147406
+            ],
+            [
+              -1.8510915,
+              52.5148252
+            ],
+            [
+              -1.8511386,
+              52.5147683
+            ],
+            [
+              -1.8508046,
+              52.514666
+            ],
+            [
+              -1.8507107,
+              52.5147794
+            ],
+            [
+              -1.8507687,
+              52.5147972
+            ]
+          ]
+        ]
+      },
+      "id": "way/143749129"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/143954624",
+        "addr:city": "Birmingham",
+        "addr:housenumber": "3",
+        "addr:postcode": "B23 6UJ",
+        "addr:street": "Gravelly Lane",
+        "building": "yes",
+        "name": "Prestige Valeting Centre",
+        "ref:GB:uprn": "100071387059"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.8426321,
+              52.5263787
+            ],
+            [
+              -1.8426704,
+              52.5263054
+            ],
+            [
+              -1.8423705,
+              52.5262475
+            ],
+            [
+              -1.8423322,
+              52.5263207
+            ],
+            [
+              -1.8426321,
+              52.5263787
+            ]
+          ]
+        ]
+      },
+      "id": "way/143954624"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/151485075",
+        "building": "yes",
+        "name": "Storm Car Care and Valeting Centre",
+        "note": "Former petrol station",
+        "source": "Bing;survey"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.6226561,
+              52.7964904
+            ],
+            [
+              -1.6226295,
+              52.7963619
+            ],
+            [
+              -1.622536,
+              52.7963689
+            ],
+            [
+              -1.622529,
+              52.796335
+            ],
+            [
+              -1.6222685,
+              52.7963548
+            ],
+            [
+              -1.6222854,
+              52.7964361
+            ],
+            [
+              -1.6223249,
+              52.7964331
+            ],
+            [
+              -1.6223318,
+              52.7964663
+            ],
+            [
+              -1.6224443,
+              52.7964578
+            ],
+            [
+              -1.6224542,
+              52.7965057
+            ],
+            [
+              -1.6226561,
+              52.7964904
+            ]
+          ]
+        ]
+      },
+      "id": "way/151485075"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160986557",
+        "building": "industrial",
+        "name": "New Image Car Detailing",
+        "opening_hours": "Mo-Fr 08:00-17:00",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "shop": "car_repair",
+        "source": "Bing",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.2992363,
+              52.6244432
+            ],
+            [
+              1.2988045,
+              52.624321
+            ],
+            [
+              1.2988664,
+              52.6242447
+            ],
+            [
+              1.2993713,
+              52.6243912
+            ],
+            [
+              1.2993359,
+              52.6244339
+            ],
+            [
+              1.29926,
+              52.6244124
+            ],
+            [
+              1.2992363,
+              52.6244432
+            ]
+          ]
+        ]
+      },
+      "id": "way/160986557"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/174327985",
+        "addr:housenumber": "38",
+        "addr:postcode": "CF72 9NE",
+        "addr:street": "Cowbridge Road",
+        "amenity": "car_wash",
+        "automated": "no",
+        "name": "AA Hand Car Wash and Valeting",
+        "phone": "+44 7454 525311",
+        "self_service": "no",
+        "website": "https://aa-hand-car-wash-and-valeting.business.site/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -3.3936021,
+              51.5220942
+            ],
+            [
+              -3.3934294,
+              51.5219206
+            ],
+            [
+              -3.3933067,
+              51.521806
+            ],
+            [
+              -3.3933446,
+              51.5217859
+            ],
+            [
+              -3.3932558,
+              51.5216845
+            ],
+            [
+              -3.3928491,
+              51.5218722
+            ],
+            [
+              -3.3929375,
+              51.5218836
+            ],
+            [
+              -3.3933713,
+              51.5222018
+            ],
+            [
+              -3.3936021,
+              51.5220942
+            ]
+          ]
+        ]
+      },
+      "id": "way/174327985"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/210683969",
+        "amenity": "car_wash",
+        "building": "yes",
+        "name": "Angelo's Hand Car Wash & Valeting"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.5483731,
+              51.6530173
+            ],
+            [
+              0.5484826,
+              51.6530412
+            ],
+            [
+              0.5484644,
+              51.6530732
+            ],
+            [
+              0.5484059,
+              51.6531762
+            ],
+            [
+              0.5482965,
+              51.6531523
+            ],
+            [
+              0.5483731,
+              51.6530173
+            ]
+          ]
+        ]
+      },
+      "id": "way/210683969"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/217951532",
+        "amenity": "car_wash",
+        "automated": "no",
+        "name": "Excellent Hand Car Wash & Valeting",
+        "opening_hours": "Mo-Sa 08:00-18:00; Su,PH 10:00-16:00",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.3383379,
+              50.9700812
+            ],
+            [
+              -1.3382391,
+              50.9700701
+            ],
+            [
+              -1.3381189,
+              50.9700566
+            ],
+            [
+              -1.3381016,
+              50.9701199
+            ],
+            [
+              -1.3383191,
+              50.9701453
+            ],
+            [
+              -1.3383379,
+              50.9700812
+            ]
+          ]
+        ]
+      },
+      "id": "way/217951532"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/222014530",
+        "building": "roof",
+        "name": "Hand Car Wash and Valeting"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.3288189,
+              51.5289307
+            ],
+            [
+              -0.3288202,
+              51.5289006
+            ],
+            [
+              -0.3287169,
+              51.5288989
+            ],
+            [
+              -0.3287157,
+              51.528929
+            ],
+            [
+              -0.3288189,
+              51.5289307
+            ]
+          ]
+        ]
+      },
+      "id": "way/222014530"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/261157330",
+        "amenity": "car_wash",
+        "building": "roof",
+        "name": "Hand Car Wash and Valeting"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.2691529,
+              53.1013493
+            ],
+            [
+              -1.2690131,
+              53.1013493
+            ],
+            [
+              -1.2690132,
+              53.1013931
+            ],
+            [
+              -1.269153,
+              53.1013929
+            ],
+            [
+              -1.2691529,
+              53.1013493
+            ]
+          ]
+        ]
+      },
+      "id": "way/261157330"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/268228717",
+        "addr:city": "Norwich",
+        "addr:country": "GB",
+        "addr:postcode": "NR3 2DU",
+        "addr:street": "Havers Road",
+        "amenity": "car_wash",
+        "attended": "yes",
+        "automated": "yes",
+        "name": "Arc Valeting Centre",
+        "opening_hours": "Mo-Sa 08:00-20:00; Su 09:00-17:00",
+        "operator": "IMO",
+        "phone": "+44 1603 408445",
+        "self_service": "no",
+        "url": "https://www.imocarwash.com/gb/car-washes/norfolk/arc-car-wash-norwich/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.2811445,
+              52.643091
+            ],
+            [
+              1.2812026,
+              52.643225
+            ],
+            [
+              1.2812291,
+              52.6432502
+            ],
+            [
+              1.2813005,
+              52.6434379
+            ],
+            [
+              1.2812886,
+              52.6434612
+            ],
+            [
+              1.2812542,
+              52.6434861
+            ],
+            [
+              1.2812079,
+              52.6435061
+            ],
+            [
+              1.2811484,
+              52.6435134
+            ],
+            [
+              1.2810598,
+              52.643515
+            ],
+            [
+              1.2809963,
+              52.6435029
+            ],
+            [
+              1.2809487,
+              52.6433874
+            ],
+            [
+              1.2808455,
+              52.6431434
+            ],
+            [
+              1.2811445,
+              52.643091
+            ]
+          ]
+        ]
+      },
+      "id": "way/268228717"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/294320255",
+        "addr:city": "Evesham",
+        "addr:postcode": "WR11 4JA",
+        "addr:street": "Avon Street",
+        "amenity": "car_wash",
+        "automated": "no",
+        "building": "yes",
+        "name": "Evesham Valeting Centre",
+        "payment:cash": "yes",
+        "self_service": "no",
+        "source:postcode": "open_data_sources"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.9480327,
+              52.0945215
+            ],
+            [
+              -1.9482837,
+              52.094527
+            ],
+            [
+              -1.9482967,
+              52.0943066
+            ],
+            [
+              -1.9480457,
+              52.0943011
+            ],
+            [
+              -1.9480327,
+              52.0945215
+            ]
+          ]
+        ]
+      },
+      "id": "way/294320255"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/300966736",
+        "addr:housename": "Clean Machine",
+        "addr:postcode": "CM3 1BQ",
+        "addr:street": "Main Road",
+        "amenity": "car_wash",
+        "building": "yes",
+        "name": "Clean Machine Car Valeting",
+        "source": "Bing/Knowledge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.4547844,
+              51.809164
+            ],
+            [
+              0.4549159,
+              51.8092012
+            ],
+            [
+              0.4548789,
+              51.8092512
+            ],
+            [
+              0.4548441,
+              51.8092413
+            ],
+            [
+              0.4548229,
+              51.8092699
+            ],
+            [
+              0.4547262,
+              51.8092425
+            ],
+            [
+              0.4547844,
+              51.809164
+            ]
+          ]
+        ]
+      },
+      "id": "way/300966736"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/301719299",
+        "addr:city": "Alcester",
+        "addr:postcode": "B49 6HW",
+        "addr:street": "Arden Road",
+        "building": "yes",
+        "email": "info@ga-valeting.co.uk",
+        "name": "G A Valeting",
+        "phone": "+44 1789 400651",
+        "shop": "valeting",
+        "website": "http://ga-valeting.co.uk"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.869248,
+              52.2250253
+            ],
+            [
+              -1.8692927,
+              52.2251737
+            ],
+            [
+              -1.8694381,
+              52.2251574
+            ],
+            [
+              -1.8693932,
+              52.2250087
+            ],
+            [
+              -1.869248,
+              52.2250253
+            ]
+          ]
+        ]
+      },
+      "id": "way/301719299"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/319418609",
+        "addr:city": "Kilmarnock",
+        "addr:housenumber": "2",
+        "addr:postcode": "KA1 2NN",
+        "addr:street": "Southhook Road",
+        "building": "yes",
+        "name": "Smart Car Valeting Centre",
+        "phone": "+44 1563 574 070"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -4.5175844,
+              55.6154132
+            ],
+            [
+              -4.5175918,
+              55.6154023
+            ],
+            [
+              -4.5174829,
+              55.6153788
+            ],
+            [
+              -4.5173435,
+              55.6155848
+            ],
+            [
+              -4.5174521,
+              55.6156082
+            ],
+            [
+              -4.517493,
+              55.6155478
+            ],
+            [
+              -4.5179275,
+              55.6156416
+            ],
+            [
+              -4.5180186,
+              55.615507
+            ],
+            [
+              -4.5175844,
+              55.6154132
+            ]
+          ]
+        ]
+      },
+      "id": "way/319418609"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/323911183",
+        "addr:city": "Barnsley",
+        "addr:country": "GB",
+        "addr:postcode": "S70 3NX",
+        "addr:street": "Wombwell Lane",
+        "addr:suburb": "Stairfoot",
+        "amenity": "car_wash",
+        "automated": "no",
+        "building": "industrial",
+        "name": "Expert Valeting",
+        "ref:GB:uprn": "2007008593",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.4361537,
+              53.5434383
+            ],
+            [
+              -1.4360914,
+              53.5434007
+            ],
+            [
+              -1.4361178,
+              53.5433852
+            ],
+            [
+              -1.4360298,
+              53.543332
+            ],
+            [
+              -1.4359904,
+              53.543355
+            ],
+            [
+              -1.4360383,
+              53.5433839
+            ],
+            [
+              -1.4359662,
+              53.5434261
+            ],
+            [
+              -1.4358736,
+              53.5434802
+            ],
+            [
+              -1.4359762,
+              53.5435421
+            ],
+            [
+              -1.4360733,
+              53.5434853
+            ],
+            [
+              -1.4361537,
+              53.5434383
+            ]
+          ]
+        ]
+      },
+      "id": "way/323911183"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/331747289",
+        "landuse": "commercial",
+        "name": "SDW Valeting"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.2060269,
+              53.0133509
+            ],
+            [
+              -2.2055467,
+              53.0133932
+            ],
+            [
+              -2.2056124,
+              53.0135773
+            ],
+            [
+              -2.2056826,
+              53.0136223
+            ],
+            [
+              -2.2057144,
+              53.0136932
+            ],
+            [
+              -2.2057522,
+              53.0137829
+            ],
+            [
+              -2.2061492,
+              53.013741
+            ],
+            [
+              -2.2060269,
+              53.0133509
+            ]
+          ]
+        ]
+      },
+      "id": "way/331747289"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/339625805",
+        "addr:city": "Perth",
+        "addr:housenumber": "7",
+        "addr:postcode": "PH1 2AS",
+        "addr:street": "Feus Road",
+        "amenity": "car_wash",
+        "building": "yes",
+        "check_date": "2026-02-27",
+        "name": "IMIG Car Wash & Valeting"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -3.4456593,
+              56.3997298
+            ],
+            [
+              -3.4455271,
+              56.399757
+            ],
+            [
+              -3.4456057,
+              56.3998739
+            ],
+            [
+              -3.4457379,
+              56.3998467
+            ],
+            [
+              -3.4456593,
+              56.3997298
+            ]
+          ]
+        ]
+      },
+      "id": "way/339625805"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/353002653",
+        "addr:city": "Cockermouth",
+        "addr:housename": "Brewshers Workshop",
+        "addr:postcode": "CA13 9GX",
+        "addr:street": "Main Street",
+        "building": "yes",
+        "name": "MP Auto Detailing",
+        "phone": "+44 1900 825438",
+        "ref:GB:uprn": "100110798704",
+        "shop": "car_repair",
+        "website": "www.mpautodetailing.co.uk"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -3.3632362,
+              54.6641502
+            ],
+            [
+              -3.3632082,
+              54.6642906
+            ],
+            [
+              -3.3633273,
+              54.6642974
+            ],
+            [
+              -3.3633529,
+              54.6641542
+            ],
+            [
+              -3.3632362,
+              54.6641502
+            ]
+          ]
+        ]
+      },
+      "id": "way/353002653"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/360778722",
+        "building": "yes",
+        "name": "Al Rauf's Valeting N Tyres"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.9980844,
+              52.4979777
+            ],
+            [
+              -1.9982267,
+              52.4980189
+            ],
+            [
+              -1.9983874,
+              52.4978134
+            ],
+            [
+              -1.9982449,
+              52.4977723
+            ],
+            [
+              -1.9980844,
+              52.4979777
+            ]
+          ]
+        ]
+      },
+      "id": "way/360778722"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/370462286",
+        "amenity": "car_wash",
+        "building": "yes",
+        "name": "Durham Hand Car Valeting"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.5724165,
+              54.7831775
+            ],
+            [
+              -1.572208,
+              54.7830661
+            ],
+            [
+              -1.5721316,
+              54.7831137
+            ],
+            [
+              -1.5723401,
+              54.7832251
+            ],
+            [
+              -1.5724165,
+              54.7831775
+            ]
+          ]
+        ]
+      },
+      "id": "way/370462286"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/399248786",
+        "amenity": "car_wash",
+        "automated": "yes",
+        "building": "yes",
+        "name": "Durham Road Valeting Centre",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.5768646,
+              54.8930257
+            ],
+            [
+              -1.5768781,
+              54.893075
+            ],
+            [
+              -1.5770504,
+              54.8930594
+            ],
+            [
+              -1.5770369,
+              54.8930101
+            ],
+            [
+              -1.5768646,
+              54.8930257
+            ]
+          ]
+        ]
+      },
+      "id": "way/399248786"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/425212277",
+        "addr:housename": "Marble Factory",
+        "addr:street": "Avon Street",
+        "amenity": "car_wash",
+        "automated": "no",
+        "building": "yes",
+        "name": "Carshine Valeting",
+        "self_service": "no",
+        "source": "Bing"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.5761356,
+              51.4495951
+            ],
+            [
+              -2.5759174,
+              51.4493692
+            ],
+            [
+              -2.5758596,
+              51.4493909
+            ],
+            [
+              -2.5760778,
+              51.4496168
+            ],
+            [
+              -2.5761356,
+              51.4495951
+            ]
+          ]
+        ]
+      },
+      "id": "way/425212277"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/489872565",
+        "amenity": "car_wash",
+        "building": "yes",
+        "name": "Adi's Valeting",
+        "self_service": "no",
+        "source": "bing"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.970241,
+              52.6336075
+            ],
+            [
+              -1.9703289,
+              52.6335625
+            ],
+            [
+              -1.9701825,
+              52.6334571
+            ],
+            [
+              -1.9702403,
+              52.6334275
+            ],
+            [
+              -1.9701572,
+              52.6333677
+            ],
+            [
+              -1.9700115,
+              52.6334423
+            ],
+            [
+              -1.970241,
+              52.6336075
+            ]
+          ]
+        ]
+      },
+      "id": "way/489872565"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/510683599",
+        "amenity": "car_wash",
+        "automated": "no",
+        "building": "yes",
+        "name": "Executive Hand Car Wash & Valeting",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -4.1669555,
+              50.4127012
+            ],
+            [
+              -4.1674116,
+              50.4127175
+            ],
+            [
+              -4.1674212,
+              50.4126331
+            ],
+            [
+              -4.1672154,
+              50.4125549
+            ],
+            [
+              -4.1669555,
+              50.4125528
+            ],
+            [
+              -4.1669555,
+              50.4127012
+            ]
+          ]
+        ]
+      },
+      "id": "way/510683599"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/517404360",
+        "amenity": "car_wash",
+        "automated": "no",
+        "building": "roof",
+        "name": "Totton Hand Car Wash & Valeting Centre",
+        "ref:GB:uprn": "100062529120",
+        "self_service": "no",
+        "source": "DigitalGlobe-Premium"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.490171,
+              50.9184517
+            ],
+            [
+              -1.489888,
+              50.9185291
+            ],
+            [
+              -1.4899603,
+              50.9186355
+            ],
+            [
+              -1.4899782,
+              50.9186602
+            ],
+            [
+              -1.4902612,
+              50.918583
+            ],
+            [
+              -1.490171,
+              50.9184517
+            ]
+          ]
+        ]
+      },
+      "id": "way/517404360"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/526093638",
+        "amenity": "car_wash",
+        "building": "yes",
+        "name": "Cherwell Hand Car Wash & Valeting Centre"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.3310872,
+              52.0590451
+            ],
+            [
+              -1.3311929,
+              52.0588963
+            ],
+            [
+              -1.331108,
+              52.0588735
+            ],
+            [
+              -1.3310023,
+              52.0590223
+            ],
+            [
+              -1.3310872,
+              52.0590451
+            ]
+          ]
+        ]
+      },
+      "id": "way/526093638"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/558589323",
+        "amenity": "car_wash",
+        "building": "yes",
+        "name": "Rhyl Valeting Centre"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -3.4850693,
+              53.3087242
+            ],
+            [
+              -3.4852326,
+              53.3087791
+            ],
+            [
+              -3.4852939,
+              53.3087128
+            ],
+            [
+              -3.4851292,
+              53.3086579
+            ],
+            [
+              -3.4850693,
+              53.3087242
+            ]
+          ]
+        ]
+      },
+      "id": "way/558589323"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/570171618",
+        "amenity": "car_wash",
+        "building": "yes",
+        "name": "Denton Hand Car Washing & Valeting"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.112679,
+              53.4545761
+            ],
+            [
+              -2.1125088,
+              53.4546029
+            ],
+            [
+              -2.1125291,
+              53.4546487
+            ],
+            [
+              -2.1126993,
+              53.4546219
+            ],
+            [
+              -2.112679,
+              53.4545761
+            ]
+          ]
+        ]
+      },
+      "id": "way/570171618"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586029198",
+        "addr:city": "London",
+        "addr:housenumber": "Arch 287",
+        "addr:street": "Cambridge Heath Road",
+        "amenity": "car_wash",
+        "automated": "no",
+        "name": "Deep Sea Hand Car Wash & Valeting Service",
+        "opening_hours": "Mo-Sa 08:30-18:30; Su 09:00-18:00",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.0568776,
+              51.5314418
+            ],
+            [
+              -0.0568999,
+              51.5315049
+            ],
+            [
+              -0.0569492,
+              51.5314967
+            ],
+            [
+              -0.0570958,
+              51.5314726
+            ],
+            [
+              -0.0570694,
+              51.5314112
+            ],
+            [
+              -0.0569257,
+              51.5314336
+            ],
+            [
+              -0.0568776,
+              51.5314418
+            ]
+          ]
+        ]
+      },
+      "id": "way/586029198"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/620319805",
+        "amenity": "car_wash",
+        "description": "\"Hand car wash & valeting services\"",
+        "name": "Kingston Hill Valeting Centre"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.286989,
+              51.4126248
+            ],
+            [
+              -0.2863748,
+              51.4126809
+            ],
+            [
+              -0.2863801,
+              51.4127503
+            ],
+            [
+              -0.2870551,
+              51.4128539
+            ],
+            [
+              -0.2870218,
+              51.4126963
+            ],
+            [
+              -0.2870587,
+              51.4126453
+            ],
+            [
+              -0.2870259,
+              51.4126403
+            ],
+            [
+              -0.286989,
+              51.4126248
+            ]
+          ]
+        ]
+      },
+      "id": "way/620319805"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/620601082",
+        "building": "yes",
+        "name": "Ultimate Valeting & Detailing",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -5.6949234,
+              54.6026539
+            ],
+            [
+              -5.6949537,
+              54.6025197
+            ],
+            [
+              -5.6948367,
+              54.6025108
+            ],
+            [
+              -5.6948064,
+              54.602645
+            ],
+            [
+              -5.6949234,
+              54.6026539
+            ]
+          ]
+        ]
+      },
+      "id": "way/620601082"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/641842179",
+        "addr:city": "Milford on Sea",
+        "addr:postcode": "SO41 0QY",
+        "addr:street": "Keyhaven Road",
+        "amenity": "car_wash",
+        "automated": "no",
+        "building": "yes",
+        "name": "Milford Valeting Services",
+        "opening_hours": "Mo-Fr 08:00-18:00; Sa 09:00-17:00",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.5857242,
+              50.7246516
+            ],
+            [
+              -1.5857234,
+              50.7245996
+            ],
+            [
+              -1.5857071,
+              50.7245478
+            ],
+            [
+              -1.5855014,
+              50.7245189
+            ],
+            [
+              -1.5854882,
+              50.724604
+            ],
+            [
+              -1.5857242,
+              50.7246516
+            ]
+          ]
+        ]
+      },
+      "id": "way/641842179"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/659410568",
+        "amenity": "car_wash",
+        "automated": "no",
+        "building": "yes",
+        "name": "Car Park Valeting",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.2593624,
+              51.3344816
+            ],
+            [
+              -0.2593951,
+              51.334443
+            ],
+            [
+              -0.2587824,
+              51.3342403
+            ],
+            [
+              -0.2587497,
+              51.3342789
+            ],
+            [
+              -0.2593624,
+              51.3344816
+            ]
+          ]
+        ]
+      },
+      "id": "way/659410568"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/671085767",
+        "building": "industrial",
+        "name": "Tent Valeting Service Ltd.",
+        "ref:GB:uprn": "10070925352"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.4014839,
+              53.5540437
+            ],
+            [
+              -2.4013187,
+              53.5540127
+            ],
+            [
+              -2.4011998,
+              53.5542368
+            ],
+            [
+              -2.4013009,
+              53.5542558
+            ],
+            [
+              -2.4012545,
+              53.5543433
+            ],
+            [
+              -2.4013323,
+              53.5543294
+            ],
+            [
+              -2.4014839,
+              53.5540437
+            ]
+          ]
+        ]
+      },
+      "id": "way/671085767"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/692663081",
+        "addr:city": "Carrickfergus",
+        "addr:postcode": "BT38 8AS",
+        "addr:street": "Irish Quarter South",
+        "amenity": "car_wash",
+        "building": "yes",
+        "name": "Euro Hand Car Wash & Valeting Centre"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -5.8110113,
+              54.7134343
+            ],
+            [
+              -5.810811,
+              54.7135044
+            ],
+            [
+              -5.8108349,
+              54.7135272
+            ],
+            [
+              -5.8109657,
+              54.713652
+            ],
+            [
+              -5.8111662,
+              54.7135819
+            ],
+            [
+              -5.8110113,
+              54.7134343
+            ]
+          ]
+        ]
+      },
+      "id": "way/692663081"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/765212403",
+        "addr:city": "Taunton",
+        "addr:country": "GB",
+        "addr:county": "Somerset",
+        "addr:parentstreet": "Priory Bridge Road",
+        "addr:postcode": "TA1 1DX",
+        "addr:street": "Deller's Wharf",
+        "amenity": "car_wash",
+        "building": "yes",
+        "name": "Car Park Valeting",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -3.1039696,
+              51.0198396
+            ],
+            [
+              -3.1039646,
+              51.0197883
+            ],
+            [
+              -3.1036976,
+              51.0197986
+            ],
+            [
+              -3.1037026,
+              51.0198499
+            ],
+            [
+              -3.1039696,
+              51.0198396
+            ]
+          ]
+        ]
+      },
+      "id": "way/765212403"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/828093343",
+        "building": "yes",
+        "name": "Car Valeting Centre",
+        "source": "bing"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.7140438,
+              52.2018945
+            ],
+            [
+              -1.7139381,
+              52.2018277
+            ],
+            [
+              -1.7138909,
+              52.2018558
+            ],
+            [
+              -1.7137847,
+              52.2017888
+            ],
+            [
+              -1.7137173,
+              52.2018288
+            ],
+            [
+              -1.713823,
+              52.2018956
+            ],
+            [
+              -1.7136143,
+              52.2020197
+            ],
+            [
+              -1.7137205,
+              52.2020868
+            ],
+            [
+              -1.7140438,
+              52.2018945
+            ]
+          ]
+        ]
+      },
+      "id": "way/828093343"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/839391027",
+        "addr:city": "Pontefract",
+        "addr:street": "Pontefract Road",
+        "amenity": "car_wash",
+        "automated": "no",
+        "building": "roof",
+        "building:levels": "1",
+        "name": "Fast Hand Car Wash & Valeting",
+        "self_service": "no",
+        "service:vehicle:tyres": "yes"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.3029302,
+              53.6943458
+            ],
+            [
+              -1.3028998,
+              53.694328
+            ],
+            [
+              -1.3028186,
+              53.6942803
+            ],
+            [
+              -1.3026681,
+              53.6943703
+            ],
+            [
+              -1.3027454,
+              53.6944157
+            ],
+            [
+              -1.3027797,
+              53.6944358
+            ],
+            [
+              -1.3029302,
+              53.6943458
+            ]
+          ]
+        ]
+      },
+      "id": "way/839391027"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/863843373",
+        "amenity": "car_wash",
+        "landuse": "retail",
+        "name": "Platinum Valeting"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.1577164,
+              52.9070565
+            ],
+            [
+              -2.1581011,
+              52.9068329
+            ],
+            [
+              -2.1578584,
+              52.9066711
+            ],
+            [
+              -2.1575225,
+              52.906973
+            ],
+            [
+              -2.1577164,
+              52.9070565
+            ]
+          ]
+        ]
+      },
+      "id": "way/863843373"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/883203207",
+        "addr:city": "Lancing",
+        "addr:postcode": "BN15 0QZ",
+        "amenity": "car_wash",
+        "building": "yes",
+        "name": "Sam's Hand Car Wash & Valeting Centre",
+        "ref:GB:uprn": "60006340"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.3103738,
+              50.8385359
+            ],
+            [
+              -0.3103337,
+              50.8384711
+            ],
+            [
+              -0.3104337,
+              50.8384464
+            ],
+            [
+              -0.3104433,
+              50.8384619
+            ],
+            [
+              -0.3105282,
+              50.8384409
+            ],
+            [
+              -0.3104457,
+              50.8383077
+            ],
+            [
+              -0.310347,
+              50.8383321
+            ],
+            [
+              -0.3103765,
+              50.8383797
+            ],
+            [
+              -0.3102942,
+              50.8384
+            ],
+            [
+              -0.3102775,
+              50.8383732
+            ],
+            [
+              -0.3101103,
+              50.8384145
+            ],
+            [
+              -0.3102105,
+              50.8385762
+            ],
+            [
+              -0.3103738,
+              50.8385359
+            ]
+          ]
+        ]
+      },
+      "id": "way/883203207"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/888171831",
+        "amenity": "car_wash",
+        "automated": "no",
+        "building": "yes",
+        "name": "St. Asaph Hand Car Wash & Valeting Centre",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -3.4501651,
+              53.2572936
+            ],
+            [
+              -3.4500073,
+              53.2573464
+            ],
+            [
+              -3.450058,
+              53.2574127
+            ],
+            [
+              -3.4502333,
+              53.2573612
+            ],
+            [
+              -3.4501651,
+              53.2572936
+            ]
+          ]
+        ]
+      },
+      "id": "way/888171831"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/891085497",
+        "amenity": "car_wash",
+        "automated": "no",
+        "building": "yes",
+        "name": "Autocare Valeting",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.2917886,
+              52.6113208
+            ],
+            [
+              1.2917689,
+              52.611298
+            ],
+            [
+              1.291799,
+              52.6112872
+            ],
+            [
+              1.2917707,
+              52.6112539
+            ],
+            [
+              1.2921883,
+              52.6111131
+            ],
+            [
+              1.2922349,
+              52.6111659
+            ],
+            [
+              1.2917886,
+              52.6113208
+            ]
+          ]
+        ]
+      },
+      "id": "way/891085497"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/891122091",
+        "amenity": "car_wash",
+        "automated": "no",
+        "building": "yes",
+        "name": "Euro Hand Car Wash & Valeting Centre",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -5.8137426,
+              54.8514947
+            ],
+            [
+              -5.8137896,
+              54.8514425
+            ],
+            [
+              -5.8135756,
+              54.8513787
+            ],
+            [
+              -5.8135287,
+              54.8514309
+            ],
+            [
+              -5.8137426,
+              54.8514947
+            ]
+          ]
+        ]
+      },
+      "id": "way/891122091"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/902145748",
+        "addr:city": "London",
+        "addr:street": "Wandsworth Bridge Road",
+        "building": "yes",
+        "name": "Fulham Valeting",
+        "shop": "dry_cleaning"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.1913428,
+              51.4707437
+            ],
+            [
+              -0.191616,
+              51.4707213
+            ],
+            [
+              -0.1916053,
+              51.4706706
+            ],
+            [
+              -0.1913321,
+              51.4706929
+            ],
+            [
+              -0.1913428,
+              51.4707437
+            ]
+          ]
+        ]
+      },
+      "id": "way/902145748"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/945057226",
+        "addr:housenumber": "14",
+        "addr:street": "Cornwallis Street",
+        "building": "yes",
+        "name": "Priory Meadow Valeting Services",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.5811901,
+              50.8585992
+            ],
+            [
+              0.5811589,
+              50.8586112
+            ],
+            [
+              0.5811004,
+              50.8585498
+            ],
+            [
+              0.5811651,
+              50.8585253
+            ],
+            [
+              0.581177,
+              50.8584871
+            ],
+            [
+              0.581179,
+              50.8584806
+            ],
+            [
+              0.5813285,
+              50.8584991
+            ],
+            [
+              0.5813117,
+              50.8585533
+            ],
+            [
+              0.5812604,
+              50.8585729
+            ],
+            [
+              0.5812195,
+              50.858588
+            ],
+            [
+              0.5811901,
+              50.8585992
+            ]
+          ]
+        ]
+      },
+      "id": "way/945057226"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/963638384",
+        "addr:city": "Llandrindod Wells",
+        "addr:country": "GB",
+        "addr:housename": "Crossing Valeting",
+        "addr:postcode": "LD1 5BH",
+        "addr:street": "Tremont Road",
+        "building": "garage",
+        "building:levels": "1",
+        "height": "2.5",
+        "name": "Crossing Valeting"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -3.3751652,
+              52.2486314
+            ],
+            [
+              -3.3752269,
+              52.2486461
+            ],
+            [
+              -3.3752765,
+              52.2485468
+            ],
+            [
+              -3.3752122,
+              52.2485263
+            ],
+            [
+              -3.3751652,
+              52.2486314
+            ]
+          ]
+        ]
+      },
+      "id": "way/963638384"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/988329042",
+        "amenity": "car_wash",
+        "building": "yes",
+        "name": "Coach House Valeting"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.215808,
+              53.1629267
+            ],
+            [
+              -2.2158483,
+              53.1628313
+            ],
+            [
+              -2.2157666,
+              53.1628188
+            ],
+            [
+              -2.2157263,
+              53.1629142
+            ],
+            [
+              -2.215808,
+              53.1629267
+            ]
+          ]
+        ]
+      },
+      "id": "way/988329042"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1011841016",
+        "landuse": "commercial",
+        "name": "Netley Marsh Hand Car Wash & Valeting Centre"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.5337603,
+              50.9161977
+            ],
+            [
+              -1.5341525,
+              50.9162583
+            ],
+            [
+              -1.5342439,
+              50.9160507
+            ],
+            [
+              -1.5341809,
+              50.9160388
+            ],
+            [
+              -1.5342408,
+              50.9159412
+            ],
+            [
+              -1.5339162,
+              50.9158829
+            ],
+            [
+              -1.533869,
+              50.9159415
+            ],
+            [
+              -1.533836,
+              50.9160178
+            ],
+            [
+              -1.5337812,
+              50.9161478
+            ],
+            [
+              -1.5337603,
+              50.9161977
+            ]
+          ]
+        ]
+      },
+      "id": "way/1011841016"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1052705879",
+        "addr:postcode": "L15 4LL",
+        "amenity": "car_wash",
+        "building": "yes",
+        "name": "Splash Car Valeting Centre",
+        "ref:GB:uprn": "38117903",
+        "source:addr:postcode": "ONSUD;OS Open UPRN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.9289999,
+              53.4003788
+            ],
+            [
+              -2.9290559,
+              53.4002813
+            ],
+            [
+              -2.9290034,
+              53.4002681
+            ],
+            [
+              -2.9290583,
+              53.4001853
+            ],
+            [
+              -2.9289076,
+              53.4001512
+            ],
+            [
+              -2.9289252,
+              53.4001358
+            ],
+            [
+              -2.9288534,
+              53.4001075
+            ],
+            [
+              -2.9287707,
+              53.4001904
+            ],
+            [
+              -2.9288423,
+              53.4002159
+            ],
+            [
+              -2.9288504,
+              53.4002082
+            ],
+            [
+              -2.9289111,
+              53.4002201
+            ],
+            [
+              -2.928896,
+              53.4002451
+            ],
+            [
+              -2.9288411,
+              53.4002361
+            ],
+            [
+              -2.9287781,
+              53.4003301
+            ],
+            [
+              -2.9289999,
+              53.4003788
+            ]
+          ]
+        ]
+      },
+      "id": "way/1052705879"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1065542776",
+        "addr:city": "Keynsham",
+        "addr:housenumber": "30-32",
+        "addr:postcode": "BS31 2BQ",
+        "addr:street": "Bristol Road",
+        "amenity": "car_wash",
+        "building": "commercial",
+        "building:levels": "1",
+        "building:use": "commercial",
+        "name": "Hand Car Wash & Valeting Centre",
+        "opening_hours": "09:00-18:00",
+        "roof:levels": "0",
+        "roof:shape": "flat",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.5026856,
+              51.4182921
+            ],
+            [
+              -2.5025109,
+              51.4183096
+            ],
+            [
+              -2.502536,
+              51.4184072
+            ],
+            [
+              -2.5027058,
+              51.4183854
+            ],
+            [
+              -2.5026856,
+              51.4182921
+            ]
+          ]
+        ]
+      },
+      "id": "way/1065542776"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1091088674",
+        "amenity": "car_wash",
+        "building": "yes",
+        "name": "Hand Car Wash & Valeting Centre",
+        "ref:GB:uprn": "10033159928"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.1209722,
+              51.3711676
+            ],
+            [
+              1.120968,
+              51.3712318
+            ],
+            [
+              1.1209192,
+              51.3712298
+            ],
+            [
+              1.1209171,
+              51.3712571
+            ],
+            [
+              1.1208409,
+              51.3712577
+            ],
+            [
+              1.1208502,
+              51.3711631
+            ],
+            [
+              1.1209722,
+              51.3711676
+            ]
+          ]
+        ]
+      },
+      "id": "way/1091088674"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1093079287",
+        "amenity": "car_wash",
+        "building": "yes",
+        "name": "5 Star Hand Car Wash & Valeting Centre",
+        "source": "OS OpenMap Local"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.0579973,
+              54.6164774
+            ],
+            [
+              -1.0578283,
+              54.6164627
+            ],
+            [
+              -1.0578148,
+              54.6165147
+            ],
+            [
+              -1.0581716,
+              54.6165457
+            ],
+            [
+              -1.0581894,
+              54.6164766
+            ],
+            [
+              -1.058109,
+              54.6164697
+            ],
+            [
+              -1.0581292,
+              54.6163919
+            ],
+            [
+              -1.0580219,
+              54.6163825
+            ],
+            [
+              -1.0579973,
+              54.6164774
+            ]
+          ]
+        ]
+      },
+      "id": "way/1093079287"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1105445448",
+        "amenity": "car_wash",
+        "automated": "no",
+        "building": "retail",
+        "name": "Kip Hill Valeting Centre",
+        "self_service": "no",
+        "source": "Bing"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.6887134,
+              54.8795108
+            ],
+            [
+              -1.6886417,
+              54.8794313
+            ],
+            [
+              -1.6886225,
+              54.8794371
+            ],
+            [
+              -1.6885615,
+              54.8794553
+            ],
+            [
+              -1.6885938,
+              54.879491
+            ],
+            [
+              -1.6886333,
+              54.8795348
+            ],
+            [
+              -1.6887134,
+              54.8795108
+            ]
+          ]
+        ]
+      },
+      "id": "way/1105445448"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1118864290",
+        "addr:housename": "Vulcan Motor Company",
+        "addr:postcode": "NR6 6AE",
+        "addr:street": "Vulcan Road South",
+        "amenity": "car_wash",
+        "building": "yes",
+        "name": "Prestige Valeting"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.2846129,
+              52.6584334
+            ],
+            [
+              1.2845952,
+              52.6583894
+            ],
+            [
+              1.2852411,
+              52.6582971
+            ],
+            [
+              1.2852605,
+              52.6583486
+            ],
+            [
+              1.2846129,
+              52.6584334
+            ]
+          ]
+        ]
+      },
+      "id": "way/1118864290"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1125019670",
+        "addr:city": "Sale",
+        "addr:housenumber": "13",
+        "addr:postcode": "M33 2GB",
+        "addr:street": "Baguley Road",
+        "amenity": "car_wash",
+        "automated": "no",
+        "name": "Valeting Centre",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.301079,
+              53.4205246
+            ],
+            [
+              -2.3009883,
+              53.4204136
+            ],
+            [
+              -2.3005654,
+              53.4205079
+            ],
+            [
+              -2.3006122,
+              53.4205829
+            ],
+            [
+              -2.3006808,
+              53.4206038
+            ],
+            [
+              -2.3007548,
+              53.4206185
+            ],
+            [
+              -2.3008028,
+              53.42062
+            ],
+            [
+              -2.3008695,
+              53.4206107
+            ],
+            [
+              -2.301079,
+              53.4205246
+            ]
+          ]
+        ]
+      },
+      "id": "way/1125019670"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1145201149",
+        "building": "warehouse",
+        "landuse": "retail",
+        "name": "Car Valeting Supplies"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.174585,
+              53.0212546
+            ],
+            [
+              -2.1744266,
+              53.0211197
+            ],
+            [
+              -2.1742138,
+              53.0212102
+            ],
+            [
+              -2.1743723,
+              53.0213451
+            ],
+            [
+              -2.174585,
+              53.0212546
+            ]
+          ]
+        ]
+      },
+      "id": "way/1145201149"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1178698896",
+        "amenity": "car_wash",
+        "building": "industrial",
+        "building:colour": "grey",
+        "building:levels": "1",
+        "building:material": "stone",
+        "name": "Hand Car Wash & Valeting Centre",
+        "roof:colour": "grey"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -4.2090324,
+              51.0230399
+            ],
+            [
+              -4.2089264,
+              51.0230998
+            ],
+            [
+              -4.2092443,
+              51.0233351
+            ],
+            [
+              -4.2093542,
+              51.0232735
+            ],
+            [
+              -4.2090324,
+              51.0230399
+            ]
+          ]
+        ]
+      },
+      "id": "way/1178698896"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1220638296",
+        "amenity": "car_wash",
+        "building": "commercial",
+        "name": "Euro Hand car wash & valeting centre"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -5.9874136,
+              54.6758225
+            ],
+            [
+              -5.9877464,
+              54.6759289
+            ],
+            [
+              -5.987889,
+              54.6757843
+            ],
+            [
+              -5.9875377,
+              54.6756779
+            ],
+            [
+              -5.9874136,
+              54.6758225
+            ]
+          ]
+        ]
+      },
+      "id": "way/1220638296"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1244227776",
+        "addr:city": "Rotherham",
+        "addr:postcode": "S62 6ES",
+        "addr:street": "Hollybush Street",
+        "amenity": "car_wash",
+        "building": "yes",
+        "name": "Rotherham Car Valeting"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.3428275,
+              53.4539224
+            ],
+            [
+              -1.3429564,
+              53.4538831
+            ],
+            [
+              -1.3428506,
+              53.45376
+            ],
+            [
+              -1.3427178,
+              53.4538005
+            ],
+            [
+              -1.3427288,
+              53.4538133
+            ],
+            [
+              -1.3426251,
+              53.4538448
+            ],
+            [
+              -1.3426813,
+              53.4539101
+            ],
+            [
+              -1.3427888,
+              53.4538773
+            ],
+            [
+              -1.3428275,
+              53.4539224
+            ]
+          ]
+        ]
+      },
+      "id": "way/1244227776"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1273887765",
+        "addr:city": "Canvey Island",
+        "addr:housename": "Morrison's",
+        "addr:street": "Roscommon Way",
+        "amenity": "car_wash",
+        "automated": "no",
+        "building": "yes",
+        "name": "Car Park Valeting",
+        "self_service": "no",
+        "website": "https://www.carparkvaleting.com/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.5495727,
+              51.5226448
+            ],
+            [
+              0.5495578,
+              51.5226003
+            ],
+            [
+              0.5497212,
+              51.5225785
+            ],
+            [
+              0.5497366,
+              51.522623
+            ],
+            [
+              0.5495727,
+              51.5226448
+            ]
+          ]
+        ]
+      },
+      "id": "way/1273887765"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1278310466",
+        "amenity": "car_wash",
+        "building": "industrial",
+        "name": "Dudley Port Car Wash & Valeting"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.0472613,
+              52.5254324
+            ],
+            [
+              -2.0473297,
+              52.5256076
+            ],
+            [
+              -2.047339,
+              52.5256306
+            ],
+            [
+              -2.0474154,
+              52.5256199
+            ],
+            [
+              -2.0474299,
+              52.5256179
+            ],
+            [
+              -2.0474261,
+              52.5256079
+            ],
+            [
+              -2.0475015,
+              52.525572
+            ],
+            [
+              -2.0474565,
+              52.5254529
+            ],
+            [
+              -2.0474295,
+              52.5254566
+            ],
+            [
+              -2.0473946,
+              52.5253645
+            ],
+            [
+              -2.0473223,
+              52.5253746
+            ],
+            [
+              -2.047381,
+              52.5255298
+            ],
+            [
+              -2.0473566,
+              52.5255332
+            ],
+            [
+              -2.0473156,
+              52.5254248
+            ],
+            [
+              -2.0472613,
+              52.5254324
+            ]
+          ]
+        ]
+      },
+      "id": "way/1278310466"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1284505366",
+        "addr:city": "Swadlincote",
+        "addr:housenumber": "5H",
+        "addr:postcode": "DE11 9DL",
+        "addr:street": "Boardman Road",
+        "building": "industrial",
+        "name": "Dexterous Detailing",
+        "ref:GB:uprn": "100032245094"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.5790898,
+              52.7681221
+            ],
+            [
+              -1.5790336,
+              52.7680774
+            ],
+            [
+              -1.5789224,
+              52.7681286
+            ],
+            [
+              -1.5789786,
+              52.7681733
+            ],
+            [
+              -1.5790898,
+              52.7681221
+            ]
+          ]
+        ]
+      },
+      "id": "way/1284505366"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1291749098",
+        "addr:city": "Pontyclun",
+        "addr:housenumber": "10F",
+        "addr:postcode": "CF72 9FQ",
+        "addr:street": "Hepworth Business Park",
+        "building": "yes",
+        "email": "scruffymuttdetailing@gmail.com",
+        "name": "Scruffy Mutt Auto Detailing",
+        "opening_hours": "Tu-Sa 09:30-18:00",
+        "phone": "+44 7392 789690",
+        "service:vehicle:body_repair": "yes",
+        "service:vehicle:detailing": "yes",
+        "service:vehicle:painting": "yes",
+        "shop": "car_repair",
+        "website": "https://scruffymuttdetailing.uk"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -3.4045063,
+              51.5310484
+            ],
+            [
+              -3.4049518,
+              51.5306592
+            ],
+            [
+              -3.4047154,
+              51.5305545
+            ],
+            [
+              -3.4042701,
+              51.5309438
+            ],
+            [
+              -3.4045063,
+              51.5310484
+            ]
+          ]
+        ]
+      },
+      "id": "way/1291749098"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1311057426",
+        "amenity": "car_wash",
+        "automated": "no",
+        "name": "Bloxwich Car Valeting Centre",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.9944022,
+              52.6232921
+            ],
+            [
+              -1.9945573,
+              52.623477
+            ],
+            [
+              -1.9951987,
+              52.6232831
+            ],
+            [
+              -1.9951719,
+              52.6231236
+            ],
+            [
+              -1.9951183,
+              52.6230975
+            ],
+            [
+              -1.9950673,
+              52.6230926
+            ],
+            [
+              -1.9950056,
+              52.6230926
+            ],
+            [
+              -1.9944022,
+              52.6232921
+            ]
+          ]
+        ]
+      },
+      "id": "way/1311057426"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1324874356",
+        "amenity": "car_wash",
+        "building": "industrial",
+        "name": "Royale Hand Car Wash & Valeting Centre"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.996967,
+              52.5026897
+            ],
+            [
+              -1.9967559,
+              52.5027128
+            ],
+            [
+              -1.9967974,
+              52.5028528
+            ],
+            [
+              -1.9970084,
+              52.5028296
+            ],
+            [
+              -1.996967,
+              52.5026897
+            ]
+          ]
+        ]
+      },
+      "id": "way/1324874356"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1342498416",
+        "addr:housename": "Unit 28",
+        "addr:street": "Queens Court Trading Estate",
+        "building": "industrial",
+        "name": "4 Car Care Detailing",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.0214751,
+              52.5207902
+            ],
+            [
+              -2.0214857,
+              52.5207632
+            ],
+            [
+              -2.0215378,
+              52.5206297
+            ],
+            [
+              -2.0215356,
+              52.520621
+            ],
+            [
+              -2.0215329,
+              52.5206107
+            ],
+            [
+              -2.0214224,
+              52.5205948
+            ],
+            [
+              -2.0213529,
+              52.5207725
+            ],
+            [
+              -2.0213705,
+              52.520775
+            ],
+            [
+              -2.0214751,
+              52.5207902
+            ]
+          ]
+        ]
+      },
+      "id": "way/1342498416"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1343181213",
+        "amenity": "car_wash",
+        "building": "yes",
+        "name": "Euro hand car wash and valeting centre"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -5.9170904,
+              54.6513328
+            ],
+            [
+              -5.9174459,
+              54.6514881
+            ],
+            [
+              -5.9175306,
+              54.6514233
+            ],
+            [
+              -5.9171751,
+              54.6512679
+            ],
+            [
+              -5.9170904,
+              54.6513328
+            ]
+          ]
+        ]
+      },
+      "id": "way/1343181213"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1362535231",
+        "building": "yes",
+        "name": "Pesha MK Detailing",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.2800613,
+              53.5986924
+            ],
+            [
+              -2.2802433,
+              53.598696
+            ],
+            [
+              -2.2802419,
+              53.5987208
+            ],
+            [
+              -2.2803085,
+              53.5987221
+            ],
+            [
+              -2.2803268,
+              53.5987224
+            ],
+            [
+              -2.2803302,
+              53.5986599
+            ],
+            [
+              -2.2805013,
+              53.5986632
+            ],
+            [
+              -2.2805051,
+              53.5985948
+            ],
+            [
+              -2.2800657,
+              53.598613
+            ],
+            [
+              -2.2800613,
+              53.5986924
+            ]
+          ]
+        ]
+      },
+      "id": "way/1362535231"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1362929141",
+        "amenity": "car_wash",
+        "building": "roof",
+        "name": "ICC Hand Car Wash & Valeting Centre",
+        "old_name": "Avis"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.4113978,
+              51.8801435
+            ],
+            [
+              -0.4114397,
+              51.8800961
+            ],
+            [
+              -0.4112064,
+              51.8800155
+            ],
+            [
+              -0.4111646,
+              51.8800648
+            ],
+            [
+              -0.4113978,
+              51.8801435
+            ]
+          ]
+        ]
+      },
+      "id": "way/1362929141"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1378685845",
+        "amenity": "car_wash",
+        "building": "yes",
+        "name": "Valeting Centre & Hand Car Wash"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.052826,
+              51.9993525
+            ],
+            [
+              1.0529011,
+              51.9993963
+            ],
+            [
+              1.052834,
+              51.9994399
+            ],
+            [
+              1.0527589,
+              51.9993962
+            ],
+            [
+              1.052826,
+              51.9993525
+            ]
+          ]
+        ]
+      },
+      "id": "way/1378685845"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1416589104",
+        "building": "yes",
+        "layer": "-1",
+        "name": "Sparkles Valeting Willerby"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.4537827,
+              53.7655262
+            ],
+            [
+              -0.4538155,
+              53.7654558
+            ],
+            [
+              -0.4537332,
+              53.7654433
+            ],
+            [
+              -0.4536958,
+              53.7655174
+            ],
+            [
+              -0.4537827,
+              53.7655262
+            ]
+          ]
+        ]
+      },
+      "id": "way/1416589104"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1422541842",
+        "addr:city": "Barnsley",
+        "addr:postcode": "S73 8EG",
+        "amenity": "car_wash",
+        "automated": "no",
+        "building": "yes",
+        "name": "Perfect-A Detailing Car Wash",
+        "ref:GB:uprn": "100052201632",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.412524,
+              53.5326026
+            ],
+            [
+              -1.4127624,
+              53.5324965
+            ],
+            [
+              -1.4126923,
+              53.5324429
+            ],
+            [
+              -1.4125827,
+              53.5323591
+            ],
+            [
+              -1.4124751,
+              53.5324042
+            ],
+            [
+              -1.4125057,
+              53.5324318
+            ],
+            [
+              -1.4124453,
+              53.5324579
+            ],
+            [
+              -1.412381,
+              53.5324856
+            ],
+            [
+              -1.412524,
+              53.5326026
+            ]
+          ]
+        ]
+      },
+      "id": "way/1422541842"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1427508336",
+        "amenity": "car_wash",
+        "building": "yes",
+        "name": "Usa Car Wash & Valeting Centre"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -5.9615448,
+              54.6767055
+            ],
+            [
+              -5.9614402,
+              54.6764411
+            ],
+            [
+              -5.9612144,
+              54.676471
+            ],
+            [
+              -5.961319,
+              54.6767354
+            ],
+            [
+              -5.9615448,
+              54.6767055
+            ]
+          ]
+        ]
+      },
+      "id": "way/1427508336"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1474564945",
+        "addr:city": "Cardiff",
+        "addr:country": "GB",
+        "addr:housename": "Cardiff Gate Retail Park",
+        "addr:postcode": "CF23 8NL",
+        "addr:street": "Dering Road",
+        "addr:suburb": "Pontprennau",
+        "amenity": "car_wash",
+        "brand:wikipedia": "en:Asda",
+        "building": "yes",
+        "contact:website": "https://storelocator.asda.com/wales/cardiff/8-dering-road-pontprennau",
+        "name": "Car Park Valeting Ltd"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -3.1295103,
+              51.5356742
+            ],
+            [
+              -3.1295093,
+              51.5355756
+            ],
+            [
+              -3.1294446,
+              51.5355758
+            ],
+            [
+              -3.1294455,
+              51.5356745
+            ],
+            [
+              -3.1295103,
+              51.5356742
+            ]
+          ]
+        ]
+      },
+      "id": "way/1474564945"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/673509580",
+        "addr:city": "Birmingham",
+        "addr:housenumber": "2",
+        "addr:street": "Hubert Road",
+        "name": "Milan Valeting Service"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9351201,
+          52.4440254
+        ]
+      },
+      "id": "node/673509580"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/928940771",
+        "marque": "Used Car",
+        "name": "Farnborough Hand Car Wash & Valeting Centre",
+        "opening_hours": "Mo-Su 08:00-18:00",
+        "shop": "car",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.755926,
+          51.2747195
+        ]
+      },
+      "id": "node/928940771"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1397538762",
+        "name": "Munro Valeting Supplies",
+        "office": "company"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4540043,
+          51.8156682
+        ]
+      },
+      "id": "node/1397538762"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1771206637",
+        "amenity": "car_wash",
+        "name": "Salford Car Wash & Valeting Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2590114,
+          53.4959212
+        ]
+      },
+      "id": "node/1771206637"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2467723573",
+        "amenity": "car_wash",
+        "name": "Bridge Car Wash & Valeting Centre",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.870732,
+          52.4665345
+        ]
+      },
+      "id": "node/2467723573"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2876969286",
+        "amenity": "car_wash",
+        "name": "G's Hand Car Wash And Valeting Service"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.892689,
+          52.4676491
+        ]
+      },
+      "id": "node/2876969286"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3201832550",
+        "amenity": "car_wash",
+        "automated": "no",
+        "name": "Hand Car Wash and Valeting Centre",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1625686,
+          51.5496113
+        ]
+      },
+      "id": "node/3201832550"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3459382424",
+        "addr:housenumber": "Unit 13",
+        "name": "Major Cleans Car Valeting Service"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.589378,
+          52.2912463
+        ]
+      },
+      "id": "node/3459382424"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3653272685",
+        "name": "Al Rauf's Valeting N Tyres",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9982317,
+          52.4979227
+        ]
+      },
+      "id": "node/3653272685"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3653273460",
+        "amenity": "car_wash",
+        "name": "Al Rauf's Valeting N Tyres"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9982827,
+          52.4978509
+        ]
+      },
+      "id": "node/3653273460"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4029082933",
+        "amenity": "car_wash",
+        "automated": "no",
+        "name": "TLC Hand Car Wash Valeting Centre",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.9863968,
+          51.5141287
+        ]
+      },
+      "id": "node/4029082933"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4069971014",
+        "amenity": "car_wash",
+        "automated": "no",
+        "car_wash": "hand",
+        "name": "Bright & clean hand car wash & valeting",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.1516366,
+          52.9256866
+        ]
+      },
+      "id": "node/4069971014"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4290314988",
+        "name": "J D Valeting",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5121125,
+          54.9170033
+        ]
+      },
+      "id": "node/4290314988"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4343077470",
+        "addr:city": "South Shields",
+        "addr:street": "Maxwell Street",
+        "name": "total Detailing International",
+        "phone": "+44 191 597 1852",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4335595,
+          54.9914965
+        ]
+      },
+      "id": "node/4343077470"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4500049327",
+        "addr:city": "Gosport",
+        "addr:street": "Fareham Road",
+        "amenity": "car_wash",
+        "name": "Hand Car Wash & Valeting Centre",
+        "opening_hours": "Mo-Su 08:00-19:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.1756573,
+          50.8347417
+        ]
+      },
+      "id": "node/4500049327"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4698952161",
+        "addr:city": "North Shields",
+        "addr:street": "Oak Road",
+        "fixme": "Website broken. Needs confirming if business is still here",
+        "name": "DDB Detailing & Valleting",
+        "phone": "+44 7809 213 171",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4912527,
+          55.017142
+        ]
+      },
+      "id": "node/4698952161"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4825406578",
+        "amenity": "car_wash",
+        "automated": "no",
+        "name": "Best hand car wash & valeting centre",
+        "opening_hours": "Mo-Su 08:00-18:00",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.59707,
+          51.3485497
+        ]
+      },
+      "id": "node/4825406578"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5373004271",
+        "addr:city": "Ilford",
+        "addr:housenumber": "6a, Bracken Industrial estate",
+        "addr:postcode": "IG6 3HX",
+        "addr:street": "Forest Road",
+        "name": "Prodigious Detailing",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0998449,
+          51.5989297
+        ]
+      },
+      "id": "node/5373004271"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5506257130",
+        "addr:housenumber": "30A",
+        "addr:street": "High Road",
+        "amenity": "car_wash",
+        "name": "South Woodford Car Valeting"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0230368,
+          51.5935134
+        ]
+      },
+      "id": "node/5506257130"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5623276369",
+        "addr:city": "Ilkeston",
+        "addr:postcode": "DE7 8DW",
+        "addr:street": "Millership Way",
+        "alt_name": "British Hand Car Wash",
+        "amenity": "car_wash",
+        "car_wash": "hand",
+        "name": "Hand Car Wash & Valeting Centre",
+        "source": "survey",
+        "source:addr:postcode": "OS Open Data Codepoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3018477,
+          52.9784724
+        ]
+      },
+      "id": "node/5623276369"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5797590370",
+        "addr:city": "Peterborough",
+        "addr:postcode": "PE7 8FZ",
+        "addr:street": "Phorpres Close",
+        "addr:unit": "26",
+        "name": "Prestige Valeting",
+        "office": "company"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2625923,
+          52.5449348
+        ]
+      },
+      "id": "node/5797590370"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6477140725",
+        "amenity": "car_wash",
+        "automated": "no",
+        "name": "Advanced Valeting Centre",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4720828,
+          52.1383216
+        ]
+      },
+      "id": "node/6477140725"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6516262471",
+        "amenity": "car_wash",
+        "name": "Bubbles Car Valeting Centre",
+        "phone": "+44 7912 482274",
+        "surveillance": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.1573072,
+          53.4341974
+        ]
+      },
+      "id": "node/6516262471"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6635647850",
+        "amenity": "car_wash",
+        "automated": "no",
+        "check_date": "2026-02-20",
+        "name": "Herne Hill Car Wash & Valeting Centre",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0952608,
+          51.4578469
+        ]
+      },
+      "id": "node/6635647850"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7014857450",
+        "addr:city": "Brighton",
+        "addr:housenumber": "85",
+        "addr:postcode": "BN1 4QG",
+        "addr:street": "Preston Road",
+        "name": "CRS Car Detailing",
+        "shop": "car_parts"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1418279,
+          50.8352902
+        ]
+      },
+      "id": "node/7014857450"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7091223940",
+        "amenity": "car_wash",
+        "name": "Valeting Center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.5465397,
+          51.3693308
+        ]
+      },
+      "id": "node/7091223940"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7318231552",
+        "amenity": "car_wash",
+        "automated": "no",
+        "name": "G&G Hand Car Wash & Valeting",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2128259,
+          51.5165893
+        ]
+      },
+      "id": "node/7318231552"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7981163130",
+        "addr:city": "Leven",
+        "addr:housename": "Unit A1-2 West Burnmill Industrial Estate",
+        "addr:postcode": "KY8 4RA",
+        "addr:street": "Burnmill Road",
+        "amenity": "car_wash",
+        "automated": "no",
+        "name": "Royalty Valeting and Detailing",
+        "opening_hours": "Mo-Su 08:00-22:00",
+        "payment:cash": "yes",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0094606,
+          56.196285
+        ]
+      },
+      "id": "node/7981163130"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8397524220",
+        "name": "D&D Valeting",
+        "service:vehicle:valeting": "yes",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.0753368,
+          50.3888181
+        ]
+      },
+      "id": "node/8397524220"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8546949576",
+        "addr:city": "Durham",
+        "addr:housename": "Beehive Workshops",
+        "addr:postcode": "DH1 2XL",
+        "addr:unit": "20A",
+        "craft": "car_painter",
+        "disused:shop": "e-cigarette",
+        "name": "Mirror Finish Detailing",
+        "old_name": "Vape Durham",
+        "website": "https://www.mfd-northeast.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5356706,
+          54.7772812
+        ]
+      },
+      "id": "node/8546949576"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8657182804",
+        "amenity": "car_wash",
+        "name": "Spellbrook Hand Car Wash & Valeting Centre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1588966,
+          51.8371669
+        ]
+      },
+      "id": "node/8657182804"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8807299006",
+        "name": "GPH Detailing",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0192529,
+          53.0318195
+        ]
+      },
+      "id": "node/8807299006"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8827418782",
+        "addr:unit": "B4",
+        "name": "Gemclean Detailing",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.9733241,
+          51.384242
+        ]
+      },
+      "id": "node/8827418782"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9524277736",
+        "addr:city": "Leeds",
+        "addr:parentstreet": "Station Road",
+        "addr:place": "Station Garage",
+        "addr:postcode": "LS20 8BX",
+        "addr:suburb": "Guiseley",
+        "addr:unit": "1B",
+        "amenity": "car_wash",
+        "automated": "no",
+        "contact:facebook": "https://www.facebook.com/aireboroughvaletingservices/",
+        "name": "Aireborough Valeting Services",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.7135763,
+          53.8750206
+        ]
+      },
+      "id": "node/9524277736"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9583757828",
+        "addr:city": "London",
+        "addr:housename": "Bow Triangle Business Centre",
+        "addr:postcode": "E3 4UR",
+        "addr:street": "Eleanor Street",
+        "addr:unit": "Unit 14",
+        "contact:email": "info@tnddetailing.co.uk",
+        "name": "T & D Detailing",
+        "opening_hours": "Tu-Fr 10:30-18:00",
+        "phone": "+44 800 999 1349",
+        "service:vehicle:detailing": "yes",
+        "shop": "car_detailing",
+        "website": "https://tnddetailing.co.uk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0227523,
+          51.5245991
+        ]
+      },
+      "id": "node/9583757828"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10279029594",
+        "addr:city": "Lancaster",
+        "addr:housename": "Lowell House",
+        "addr:street": "Caton Road",
+        "amenity": "car_wash",
+        "check_date": "2025-02-10",
+        "name": "Caton Road Valeting Service",
+        "opening_hours": "Mo-Su 09:00-18:00",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7909519,
+          54.0580805
+        ]
+      },
+      "id": "node/10279029594"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10653335584",
+        "amenity": "car_wash",
+        "name": "Zimmy's Valeting Service"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3279382,
+          54.5611727
+        ]
+      },
+      "id": "node/10653335584"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10665077963",
+        "addr:city": "Hinckley",
+        "addr:housename": "West Wing",
+        "addr:housenumber": "2-4",
+        "addr:postcode": "LE10 3DU",
+        "addr:street": "Fleming Road",
+        "amenity": "car_wash",
+        "automated": "no",
+        "name": "MASON'S Detailing Studio",
+        "opening_hours": "Mo-Sa 08:00-20:00",
+        "operator": "MIDWEST",
+        "payment:american_express": "yes",
+        "payment:apple_pay": "yes",
+        "payment:cash": "yes",
+        "payment:coins": "yes",
+        "payment:contactless": "yes",
+        "payment:credit_cards": "yes",
+        "payment:cryptocurrencies": "yes",
+        "payment:debit_cards": "yes",
+        "payment:ep_easycard": "yes",
+        "payment:ep_ipass": "yes",
+        "payment:maestro": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4060069,
+          52.5373295
+        ]
+      },
+      "id": "node/10665077963"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10727589146",
+        "name": "Klean 'n' Classy Detailing",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6557302,
+          55.8917989
+        ]
+      },
+      "id": "node/10727589146"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10893034636",
+        "amenity": "car_wash",
+        "name": "Devon Hand Car Wash & Valeting Centre",
+        "opening_hours": "Mo-Su 08:00-19:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.0549274,
+          51.080906
+        ]
+      },
+      "id": "node/10893034636"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10971283818",
+        "addr:city": "Oldham",
+        "addr:housenumber": "1",
+        "addr:postcode": "OL9 6AR",
+        "addr:street": "Westbourne Street",
+        "addr:unit": "2",
+        "name": "Millenium Tyres & Detailing",
+        "shop": "tyres"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.1250398,
+          53.5427355
+        ]
+      },
+      "id": "node/10971283818"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10981503065",
+        "addr:city": "Bradford",
+        "addr:housename": "Unit 4D",
+        "addr:postcode": "BD2 1QN",
+        "addr:street": "Hillam Road",
+        "building": "industrial",
+        "name": "Prestige Valeting"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.7621281,
+          53.8123861
+        ]
+      },
+      "id": "node/10981503065"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11091231018",
+        "addr:city": "Botley",
+        "addr:housenumber": "7a",
+        "addr:postcode": "OX2 0NR",
+        "addr:street": "Hinksey Business Centre",
+        "amenity": "car_wash",
+        "automated": "no",
+        "name": "Brown Bear Carwash and Valeting",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2949034,
+          51.7523346
+        ]
+      },
+      "id": "node/11091231018"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11177943370",
+        "amenity": "car_wash",
+        "name": "Bubbles Valeting Services"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.0612224,
+          54.6170467
+        ]
+      },
+      "id": "node/11177943370"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11372132198",
+        "addr:unit": "11",
+        "name": "Carters Valeting"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.8848742,
+          51.1499573
+        ]
+      },
+      "id": "node/11372132198"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11535109194",
+        "amenity": "car_wash",
+        "automated": "no",
+        "contact:facebook": "RedcarValetingCarWash",
+        "name": "Redcar Valeting",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.0703006,
+          54.6164408
+        ]
+      },
+      "id": "node/11535109194"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11734904574",
+        "amenity": "car_wash",
+        "automated": "no",
+        "check_date": "2026-02-24",
+        "name": "Hand Car Wash & Valeting Centre",
+        "opening_hours": "08:30-19:00",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0768611,
+          51.4881496
+        ]
+      },
+      "id": "node/11734904574"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11748129904",
+        "addr:city": "Chester",
+        "addr:postcode": "CH1 6EY",
+        "addr:street": "Parkgate Road",
+        "name": "RV Detailing",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9543204,
+          53.2406982
+        ]
+      },
+      "id": "node/11748129904"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11832701264",
+        "name": "Eastfield Valeting",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.1457732,
+          56.1859505
+        ]
+      },
+      "id": "node/11832701264"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11866024987",
+        "amenity": "car_wash",
+        "automated": "no",
+        "name": "Supershine Hand Car Wash and Valeting Centre",
+        "opening_hours": "Mo-Sa 09:00-18:00; Su 10:00-18:00",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.0753247,
+          53.7177828
+        ]
+      },
+      "id": "node/11866024987"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12066607879",
+        "amenity": "car_wash",
+        "name": "Car Wash and Valeting"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9821383,
+          51.5752591
+        ]
+      },
+      "id": "node/12066607879"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12122073417",
+        "name": "Jenkins Detailing",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.9340309,
+          52.2190266
+        ]
+      },
+      "id": "node/12122073417"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12131499577",
+        "amenity": "car_wash",
+        "name": "HR Detailing",
+        "phone": "+44 7946 201418",
+        "website": "https://hoonrebels.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.0757846,
+          52.120224
+        ]
+      },
+      "id": "node/12131499577"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12153897136",
+        "addr:housenumber": "38",
+        "addr:street": "Burnhouse Industrial Estate",
+        "name": "Zulu Detailing",
+        "office": "company",
+        "website": "https://www.facebook.com/zuludetailinguk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7028355,
+          55.8601502
+        ]
+      },
+      "id": "node/12153897136"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12193077555",
+        "addr:city": "Warrington",
+        "addr:housenumber": "Unit 10",
+        "addr:street": "Queen Street",
+        "addr:suburb": "Golborne",
+        "name": "Close Attention Detailing",
+        "note": "detailing",
+        "phone": "+447712 881872",
+        "service": "vehicle",
+        "shop": "car_repair",
+        "source": "survey",
+        "website": "https://closeattention.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.5959847,
+          53.4763282
+        ]
+      },
+      "id": "node/12193077555"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12367061406",
+        "amenity": "car_wash",
+        "name": "Diamond Car Wash & Valeting Services"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5795223,
+          51.5092218
+        ]
+      },
+      "id": "node/12367061406"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12547850642",
+        "amenity": "car_wash",
+        "automated": "no",
+        "name": "Sandbach Car Wash & Valeting Centre",
+        "opening_hours": "Mo-Sa 09:00-17:30; Su 10:00-16:00",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.3609863,
+          53.1463135
+        ]
+      },
+      "id": "node/12547850642"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12654167071",
+        "addr:city": "Manchester",
+        "addr:housenumber": "1133",
+        "addr:postcode": "M40 2FU",
+        "addr:street": "Oldham Road",
+        "amenity": "car_wash",
+        "name": "Bees Hand Carwash Valeting Services"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.1806323,
+          53.5032424
+        ]
+      },
+      "id": "node/12654167071"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12798060663",
+        "addr:city": "Dungannon",
+        "addr:housenumber": "61",
+        "addr:postcode": "BT70 1LA",
+        "addr:street": "Eglish Road",
+        "amenity": "car_wash",
+        "automated": "no",
+        "name": "T22 Car Wash & Valeting Centre",
+        "opening_hours": "Tu-Fr 08:30-17:00; Sa 08:00-17:00",
+        "payment:cash": "yes",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.7916296,
+          54.4808035
+        ]
+      },
+      "id": "node/12798060663"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12872607619",
+        "addr:city": "Derby",
+        "addr:postcode": "DE1 1SX",
+        "addr:street": "Babington Lane",
+        "amenity": "car_wash",
+        "contact:instagram": "https://www.instagram.com/gvs_carwash/",
+        "name": "Green Valeting Services"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4769671,
+          52.9179082
+        ]
+      },
+      "id": "node/12872607619"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13108545646",
+        "amenity": "car_wash",
+        "automated": "no",
+        "name": "Elite valeting",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4364602,
+          53.5442136
+        ]
+      },
+      "id": "node/13108545646"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13164985743",
+        "name": "JMM Detailing",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4901845,
+          53.5504276
+        ]
+      },
+      "id": "node/13164985743"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13166006052",
+        "amenity": "car_wash",
+        "automated": "no",
+        "mobile": "+44 7578 844530",
+        "name": "Pwllheli Custom Car Valeting",
+        "opening_hours": "Mo-Su 08:00-18:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.4135146,
+          52.8909098
+        ]
+      },
+      "id": "node/13166006052"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13233566557",
+        "amenity": "car_wash",
+        "name": "USA  Car Wash & Valeting Centre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9613849,
+          54.6765866
+        ]
+      },
+      "id": "node/13233566557"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13256849911",
+        "amenity": "car_wash",
+        "name": "Euro Hand car wash & valeting centre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.987656,
+          54.6757982
+        ]
+      },
+      "id": "node/13256849911"
+    }
+  ]
+}

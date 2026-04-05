@@ -1,0 +1,1572 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-03-24T09:09:45Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/192302207",
+        "addr:city": "Linlithgow",
+        "addr:housenumber": "269",
+        "addr:postcode": "EH49 7EP",
+        "addr:street": "High Street",
+        "craft": "cleaning",
+        "name": "Impressed Home Care",
+        "phone": "+441506840583",
+        "website": "https://impressedhomecare.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6080733,
+          55.9758713
+        ]
+      },
+      "id": "node/192302207"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1264990332",
+        "addr:housenumber": "13",
+        "addr:postcode": "M33 3AB",
+        "addr:street": "Hope Road",
+        "name": "Cleaning Solutions",
+        "phone": "+44 161 718 0800",
+        "shop": "cleaning"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.3184645,
+          53.4235294
+        ]
+      },
+      "id": "node/1264990332"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2288581249",
+        "addr:city": "Nottingham",
+        "addr:housenumber": "351",
+        "addr:postcode": "NG8 5BX",
+        "addr:street": "Nuthall Road",
+        "craft": "cleaning",
+        "name": "Ideal Cleaning Services",
+        "source": "survey",
+        "source:addr": "ONS",
+        "website": "https://www.idealcleaning.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.1884325,
+          52.975188
+        ]
+      },
+      "id": "node/2288581249"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2960378465",
+        "addr:street": "West End Arcade",
+        "craft": "cleaning",
+        "name": "Executive Cleaners",
+        "phone": "+44 7365141869",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.1532414,
+          52.9542935
+        ]
+      },
+      "id": "node/2960378465"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3903195148",
+        "addr:city": "Lancaster",
+        "addr:housenumber": "35-37",
+        "addr:postcode": "LA1 1NS",
+        "addr:street": "North Road",
+        "check_date": "2024-01",
+        "craft": "cleaning",
+        "name": "Lune Property Services",
+        "old_name": "Fabrix",
+        "phone": "+44 1524 572057",
+        "website": "https://lunepropertyservices.co.uk/",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.797913,
+          54.050501
+        ]
+      },
+      "id": "node/3903195148"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4033010110",
+        "addr:city": "London",
+        "addr:housename": "Spur House",
+        "addr:housenumber": "14",
+        "addr:postcode": "SW19 3BJ",
+        "addr:street": "Morden Road",
+        "craft": "cleaning",
+        "name": "House Cleaning London",
+        "opening_hours": "Mo-Fr 08:00-20:00; Sa,Su 10:00-17:00",
+        "phone": "+44 20 3455 5999",
+        "website": "https://www.housecleaning-london.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1929947,
+          51.4148666
+        ]
+      },
+      "id": "node/4033010110"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4320749636",
+        "addr:city": "Wigan",
+        "addr:housenumber": "14",
+        "addr:postcode": "WN1 3AZ",
+        "addr:street": "Spring Grove",
+        "craft": "cleaning",
+        "name": "Sweep and Swab Wigan",
+        "phone": "+44 1942 562 029",
+        "website": "https://www.sweepandswabwigan.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.6220544,
+          53.5428248
+        ]
+      },
+      "id": "node/4320749636"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4833313038",
+        "addr:city": "Liverpool",
+        "addr:housename": "Eco steam clean Liverpool Ltd",
+        "addr:housenumber": "21",
+        "addr:postcode": "L22 3XN",
+        "addr:street": "Haigh Road",
+        "addr:suburb": "Waterloo",
+        "craft": "cleaning",
+        "email": "eco-steamclean@hotmail.co.uk",
+        "name": "Eco steam clean Liverpool Ltd",
+        "phone": "+44 151 384 5700",
+        "website": "https://www.eco-steamclean.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0188838,
+          53.4771223
+        ]
+      },
+      "id": "node/4833313038"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4834378704",
+        "craft": "cleaning",
+        "name": "Pressed4time"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4581669,
+          55.0411829
+        ]
+      },
+      "id": "node/4834378704"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4995459079",
+        "craft": "cleaning",
+        "name": "Excel Cleaning Solutions"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.330699,
+          53.0247839
+        ]
+      },
+      "id": "node/4995459079"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5459111911",
+        "addr:city": "East Cowes",
+        "addr:country": "GB",
+        "addr:housenumber": "15",
+        "addr:postcode": "PO32 6QY",
+        "addr:street": "York Avenue",
+        "craft": "cleaning",
+        "name": "Madvik"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2885896,
+          50.7578803
+        ]
+      },
+      "id": "node/5459111911"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5837936047",
+        "addr:city": "Manchester",
+        "addr:housenumber": "483",
+        "addr:postcode": "M16 9HF",
+        "addr:street": "Chester Road",
+        "craft": "cleaning",
+        "name": "Ben's Gutters"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2699188,
+          53.4642979
+        ]
+      },
+      "id": "node/5837936047"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6370462730",
+        "addr:city": "Lancaster",
+        "addr:postcode": "LA1 3NX",
+        "addr:street": "Ladies Walk",
+        "addr:unit": "15",
+        "craft": "cleaning",
+        "name": "R&B Cleaning Service Ltd."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7934148,
+          54.0563243
+        ]
+      },
+      "id": "node/6370462730"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6484100876",
+        "addr:city": "Staines-upon-Thames",
+        "addr:housenumber": "92",
+        "addr:postcode": "TW18 2AE",
+        "addr:street": "Gresham Road",
+        "check_date": "2025-04-25",
+        "craft": "cleaning",
+        "name": "Crystal Cleaners"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.508998,
+          51.4296588
+        ]
+      },
+      "id": "node/6484100876"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7146566019",
+        "addr:city": "Colchester",
+        "addr:housenumber": "48a",
+        "addr:postcode": "CO2 8WJ",
+        "addr:street": "William Harris Way",
+        "craft": "cleaning",
+        "name": "J&J Contract Cleaning"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.900369,
+          51.8612931
+        ]
+      },
+      "id": "node/7146566019"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7489282930",
+        "craft": "cleaning",
+        "name": "PHS Washrooms"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.5277494,
+          51.478398
+        ]
+      },
+      "id": "node/7489282930"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7515048639",
+        "addr:housenumber": "Unit 7",
+        "addr:street": "Station Road",
+        "craft": "cleaning",
+        "name": "Bedford Window Cleaning"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5193067,
+          52.1727567
+        ]
+      },
+      "id": "node/7515048639"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7528803261",
+        "addr:city": "Belfast",
+        "addr:country": "GB",
+        "addr:housenumber": "159",
+        "addr:postcode": "BT6 0FN",
+        "addr:street": "Mount Merrion Avenue",
+        "craft": "cleaning",
+        "email": "info@carpetprobelfast.co.uk",
+        "name": "Carpet Pro Belfast",
+        "phone": "+44 28 95320229",
+        "website": "https://www.carpetprobelfast.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9121483,
+          54.5936544
+        ]
+      },
+      "id": "node/7528803261"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7887985315",
+        "addr:housenumber": "4",
+        "addr:postcode": "EN3 6GS",
+        "addr:street": "Island Centre Way",
+        "craft": "cleaning"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0168936,
+          51.6687712
+        ]
+      },
+      "id": "node/7887985315"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7907946584",
+        "addr:city": "London",
+        "addr:housenumber": "7",
+        "addr:postcode": "N1 6NQ",
+        "addr:street": "Fanshaw Street",
+        "craft": "cleaning",
+        "facebook": "https://www.facebook.com/wgcuk/",
+        "name": "WGC",
+        "opening_hours": "Mo-Fr 09:00-17:30",
+        "phone": "+44 20 7729 2980",
+        "website": "https://www.wgc.ltd.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0805449,
+          51.5294329
+        ]
+      },
+      "id": "node/7907946584"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8202276821",
+        "addr:city": "Deal",
+        "addr:housenumber": "20",
+        "addr:postcode": "CT14 6ET",
+        "addr:street": "Queen Street",
+        "contact:facebook": "https://www.facebook.com/dealhomecare.cleaning",
+        "craft": "cleaning",
+        "name": "Deal Home Care",
+        "operator": "Noneywise Services",
+        "phone": "+44 1304 363889"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.4014987,
+          51.2230803
+        ]
+      },
+      "id": "node/8202276821"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8262722964",
+        "addr:city": "Chester",
+        "addr:housenumber": "21",
+        "addr:postcode": "CH3 5HB",
+        "addr:street": "Queens Road",
+        "craft": "cleaning",
+        "name": "Bright & Beautiful",
+        "phone": "+44 1244 569226",
+        "website": "https://www.brightandbeautifulhome.com/locations/chester"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.8596418,
+          53.196145
+        ]
+      },
+      "id": "node/8262722964"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8343947964",
+        "addr:city": "Canterbury",
+        "addr:housename": "Roof Cleaning & Moss Removal Canterbury",
+        "addr:housenumber": "110",
+        "addr:postcode": "CT2 9JJ",
+        "addr:street": "Blean Common",
+        "craft": "cleaning",
+        "description": "Roof Cleaning & Moss Removal Canterbury is a company that you can count on to take care of all of the needs that you may have when it comes to the appearance of your roof and its maintenance. Many companies that build or repair and replace roofs won’t be",
+        "email": "info@roofcleaningmossremovalcanterbury.uk",
+        "name": "Roof Cleaning & Moss Removal Canterbury",
+        "opening_hours": "Mo-Su 08:00-20:00",
+        "operator": "Roof Cleaning & Moss Removal Canterbury",
+        "phone": "+441227947122",
+        "source": "Roofing contractor;roof moss remova",
+        "website": "https://www.roofcleaningmossremovalcanterbury.uk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.0392785,
+          51.3099165
+        ]
+      },
+      "id": "node/8343947964"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8476810299",
+        "addr:city": "St Leonards-on-Sea",
+        "addr:housenumber": "79",
+        "addr:street": "Bohemia Road",
+        "craft": "cleaning",
+        "name": "Complete Cleaning Services"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.559712,
+          50.8624856
+        ]
+      },
+      "id": "node/8476810299"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8489506421",
+        "addr:housenumber": "253",
+        "addr:street": "Two Mile Hill Road",
+        "craft": "cleaning",
+        "name": "TKM Commercial Cleaning Ltd"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.5175571,
+          51.4629379
+        ]
+      },
+      "id": "node/8489506421"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8780918326",
+        "addr:city": "Stockport",
+        "addr:housenumber": "134",
+        "addr:postcode": "SK3 9ET",
+        "addr:street": "Grenville Street",
+        "craft": "cleaning",
+        "name": "Poppies Cleaning Service"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.1703999,
+          53.4024697
+        ]
+      },
+      "id": "node/8780918326"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8923919872",
+        "addr:city": "Newport",
+        "addr:housenumber": "159",
+        "addr:postcode": "NP19 8GE",
+        "addr:street": "Chepstow Road",
+        "craft": "cleaning",
+        "email": "hello@ocdcs.co.uk",
+        "name": "OCD Cleaning & Domestic Services",
+        "opening_hours": "Mo-Fr 09:30-17:00; Sa Off; Su Off",
+        "phone": "+44 1633 526 726",
+        "website": "https://ocdcs.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9770796,
+          51.5897704
+        ]
+      },
+      "id": "node/8923919872"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8977508206",
+        "craft": "cleaning",
+        "name": "Your Clean Oven"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.707727,
+          51.1828685
+        ]
+      },
+      "id": "node/8977508206"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9198300709",
+        "addr:city": "Barry",
+        "addr:housename": "Floor 2, The Shipyard",
+        "addr:housenumber": "Unit 31",
+        "addr:postcode": "CF62 5QU",
+        "addr:street": "Hood Road",
+        "craft": "cleaning",
+        "level": "2",
+        "name": "Sparkles Cleaning",
+        "opening_hours": "Mo-Fr 09:00-17:00; Sa off; Su off",
+        "opening_hours:covid19": "Mo-Fr 09:00-17:00; Sa Off; Su Off",
+        "phone": "+44 1446 737 848",
+        "website": "https://www.sparklescleaningservicescardiff.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.279305,
+          51.3990186
+        ]
+      },
+      "id": "node/9198300709"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9368638638",
+        "addr:housenumber": "124",
+        "addr:street": "Tuckton Road",
+        "check_date": "2024-01-09",
+        "craft": "cleaning",
+        "name": "Pro Clean"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.7947943,
+          50.7284589
+        ]
+      },
+      "id": "node/9368638638"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9653320474",
+        "craft": "cleaning",
+        "name": "Spring Clean",
+        "phone": "+44 1942 796046",
+        "website": "https://springcleangroupltd.business.site/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.5220513,
+          53.5488243
+        ]
+      },
+      "id": "node/9653320474"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9953125884",
+        "addr:city": "Newport",
+        "addr:housename": "Taverner Trading Estate",
+        "addr:postcode": "NP18 1BU",
+        "addr:street": "Station Approach",
+        "addr:unit": "Unit 5",
+        "craft": "cleaning",
+        "name": "Smart Clean"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9595722,
+          51.6134589
+        ]
+      },
+      "id": "node/9953125884"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10114747988",
+        "addr:city": "Soth Croydon",
+        "addr:housenumber": "54",
+        "addr:street": "Chapel View",
+        "craft": "cleaning",
+        "name": "Selsdon Property Management"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0603504,
+          51.3529383
+        ]
+      },
+      "id": "node/10114747988"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10130946145",
+        "check_date": "2022-10-26",
+        "craft": "cleaning",
+        "currency:XBT": "yes",
+        "name": "Nathan’s gutter & window cleaning",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "payment:lightning": "yes",
+        "payment:onchain": "yes",
+        "phone": "+44 7805 273715"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0578938,
+          52.932327
+        ]
+      },
+      "id": "node/10130946145"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10178179624",
+        "addr:housenumber": "17",
+        "addr:street": "West Harbour Road",
+        "check_date": "2022-11-12",
+        "craft": "cleaning",
+        "name": "Flexi Clean",
+        "phone": "+44 7962 000649",
+        "website": "https://flexiclean.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.227972,
+          55.9816716
+        ]
+      },
+      "id": "node/10178179624"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10178375306",
+        "addr:city": "St Andrews",
+        "addr:street": "South Street",
+        "brand": "Johnsons",
+        "brand:wikidata": "Q6268527",
+        "check_date": "2024-10-11",
+        "check_date:opening_hours": "2024-10-11",
+        "craft": "cleaning",
+        "name": "Johnsons",
+        "opening_hours": "Mo-Sa 08:30-17:30",
+        "phone": "+44 1334 474524",
+        "shop": "dry_cleaning",
+        "website": "https://www.johnsoncleaners.com/branch/st-andrews-1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7978909,
+          56.3391863
+        ]
+      },
+      "id": "node/10178375306"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10243261869",
+        "addr:city": "Cambridge",
+        "addr:housenumber": "56",
+        "addr:postcode": "CB4 1QY",
+        "addr:street": "Kinross Road",
+        "craft": "cleaning",
+        "name": "Jeit Window Cleaning Services",
+        "phone": "+44 771 8420289",
+        "website": "https://jeitwindowcleaning.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1384337,
+          52.2204413
+        ]
+      },
+      "id": "node/10243261869"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10275271224",
+        "craft": "cleaning",
+        "name": "All in One Cleaning Services",
+        "phone": "+447872318787",
+        "website": "https://www.all-in-one-cleaning.co.uk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.17114,
+          52.345086
+        ]
+      },
+      "id": "node/10275271224"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10822614417",
+        "addr:housename": "The Old Bank",
+        "addr:postcode": "TN31 6LP",
+        "addr:street": "Main Street",
+        "craft": "cleaning",
+        "name": "Industrial Cleaners South East"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.6014109,
+          50.9932203
+        ]
+      },
+      "id": "node/10822614417"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10905695598",
+        "addr:housenumber": "329-331",
+        "addr:street": "Holdenhurst Road",
+        "craft": "cleaning",
+        "name": "Oven King"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.8513635,
+          50.7324751
+        ]
+      },
+      "id": "node/10905695598"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11013726031",
+        "addr:city": "Cheltenham",
+        "addr:postcode": "GL53 9EW",
+        "addr:street": "Westbury Road",
+        "craft": "cleaning",
+        "name": "RD Eco Cleans",
+        "opening_hours": "24/7",
+        "operator": "RD Eco Cleans",
+        "phone": "+44 800 433 2525",
+        "website": "https://rdecocleans.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.0724725,
+          51.8780187
+        ]
+      },
+      "id": "node/11013726031"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11134152983",
+        "addr:city": "Aldershot",
+        "addr:housename": "MM House",
+        "addr:housenumber": "3-7",
+        "addr:postcode": "GU12 4NY",
+        "addr:street": "Wyndham Street",
+        "contact:fax": "+44 1252 327227",
+        "craft": "cleaning",
+        "email": "enquiries@alternativecleaning.co.uk",
+        "name": "Alternative Cleaning Limited",
+        "opening_hours": "Mo-Fr 08:30-17:30",
+        "phone": "+44 1252 313213",
+        "website": "https://alternativecleaning.co.uk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7536292,
+          51.2457194
+        ]
+      },
+      "id": "node/11134152983"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11270078939",
+        "addr:city": "Cirencester",
+        "addr:housenumber": "25",
+        "addr:postcode": "GL7 1YS",
+        "addr:street": "Elliott Road",
+        "craft": "cleaning",
+        "email": "office@cbcsuk.co.uk",
+        "name": "Cirencester Business Cleaning Services",
+        "opening_hours": "Mo-Fr 09:00-17:00; Sa-Su off",
+        "phone": "+44 1285 771360",
+        "website": "https://cbcsuk.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9583736,
+          51.7046151
+        ]
+      },
+      "id": "node/11270078939"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11335083546",
+        "addr:city": "London",
+        "addr:housenumber": "23",
+        "addr:postcode": "W1W 5BL",
+        "addr:street": "Bridford Mews",
+        "craft": "cleaning",
+        "name": "ECMS Ltd",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "phone": "+44 1474 876800",
+        "website": "https://www.ecms-ltd.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1449591,
+          51.5220111
+        ]
+      },
+      "id": "node/11335083546"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11403376429",
+        "addr:housename": "6 Bournemouth Central Business Park",
+        "addr:street": "Southcote Road",
+        "craft": "cleaning",
+        "name": "Just Cleaning Ltd"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.8558537,
+          50.7273966
+        ]
+      },
+      "id": "node/11403376429"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11417933333",
+        "addr:city": "Pontypridd",
+        "addr:housename": "The Recycling Centre",
+        "addr:postcode": "CF37 5TA",
+        "addr:street": "Severn Road",
+        "addr:unit": "A15",
+        "craft": "cleaning",
+        "fee": "yes",
+        "name": "Egan Waste Services",
+        "phone": "+44 1443 841 833",
+        "website": "https://www.eganwasteservices.co.uk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.297457,
+          51.5726892
+        ]
+      },
+      "id": "node/11417933333"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11469059680",
+        "addr:city": "Ware",
+        "addr:postcode": "SG12 9EN",
+        "addr:street": "Sucklings Yard",
+        "craft": "cleaning",
+        "name": "Kitchen & Duct Cleaning ltd",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "phone": "+44 20 8245 8850",
+        "website": "https://www.kitchendeepcleaninglondon.co.uk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.030394,
+          51.8119041
+        ]
+      },
+      "id": "node/11469059680"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11469059706",
+        "addr:city": "Ware",
+        "addr:postcode": "SG12 9EN",
+        "addr:street": "Sucklings Yard",
+        "craft": "cleaning",
+        "email": "info@cannoncleaning.co.uk",
+        "name": "Cannon Cleaning",
+        "opening_hours": "Mo-Fr 07:00-17:00",
+        "phone": "+44 800 001 4042",
+        "website": "https://cannoncleaning.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0307713,
+          51.8115435
+        ]
+      },
+      "id": "node/11469059706"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11766583521",
+        "addr:city": "Ormskirk",
+        "addr:housename": "71 Burscough Street, Ormskirk, Lancashire, L39 2EL",
+        "addr:housenumber": "71",
+        "addr:postcode": "L39 2EL",
+        "addr:street": "Burscough Street",
+        "craft": "cleaning",
+        "description": "ItzHome is your partner in home maintenance, offering a convenient and efficient platform for accessing a wide range of services. With our easy-to-use app, you can schedule and manage tasks with ease, leaving you more time to enjoy your home.",
+        "name": "Itzhome",
+        "operator": "Itzhome",
+        "phone": "+44 1695 667766",
+        "website": "https://itzhome.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.8844402,
+          53.5696662
+        ]
+      },
+      "id": "node/11766583521"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11776282642",
+        "craft": "cleaning",
+        "name": "Clubconcierge",
+        "website": "https://clubconcierge.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0708949,
+          51.492114
+        ]
+      },
+      "id": "node/11776282642"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11832726537",
+        "craft": "cleaning",
+        "name": "Ironwoman Fife"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.1454924,
+          56.1856482
+        ]
+      },
+      "id": "node/11832726537"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12010012414",
+        "addr:city": "Manchester",
+        "addr:housenumber": "46",
+        "addr:postcode": "M4 5DD",
+        "addr:street": "Henry Street",
+        "craft": "cleaning",
+        "name": "VA Clean"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2302711,
+          53.4842715
+        ]
+      },
+      "id": "node/12010012414"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12091804961",
+        "addr:housenumber": "16/4",
+        "addr:street": "Timber Bush",
+        "check_date": "2024-08-04",
+        "contact:website": "http://www.greigavinou.co.uk/",
+        "craft": "cleaning",
+        "name": "GreigAvinou"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.1676384,
+          55.9765481
+        ]
+      },
+      "id": "node/12091804961"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12118587379",
+        "addr:city": "Newport",
+        "addr:housenumber": "292",
+        "addr:postcode": "NP20 6GQ",
+        "addr:street": "Malpas Road",
+        "craft": "cleaning",
+        "email": "info@thecarpetcleaningprofessor.co.uk",
+        "name": "The Carpet Cleaning Professor",
+        "phone": "+447477 776686",
+        "website": "https://www.thecarpetcleaningprofessor.co.uk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0083796,
+          51.6055182
+        ]
+      },
+      "id": "node/12118587379"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12259628942",
+        "addr:housename": "Suite 13",
+        "addr:street": "Sandwell Business Development Centre",
+        "craft": "cleaning",
+        "name": "Vertex Facilities Management Limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9976011,
+          52.5026131
+        ]
+      },
+      "id": "node/12259628942"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12290076156",
+        "check_date": "2024-10-26",
+        "contact:website": "https://www.jscleanco.co.uk",
+        "craft": "cleaning",
+        "name": "J&S Cleanco"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5156419,
+          51.3529619
+        ]
+      },
+      "id": "node/12290076156"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12335932011",
+        "addr:city": "Nottingham",
+        "addr:housenumber": "37",
+        "addr:postcode": "NG7 7JN",
+        "addr:street": "Duke Street",
+        "check_date": "2019-11-06",
+        "craft": "cleaning",
+        "name": "Cleansmart Limited",
+        "opening_hours": "Mo-Th 09:00-17:00; Fr 09:00-16:30",
+        "phone": "+44115 8240034",
+        "source": "osm notes",
+        "website": "https://www.clean-smart.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.1686443,
+          52.9726415
+        ]
+      },
+      "id": "node/12335932011"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12364944200",
+        "addr:city": "HORLEY",
+        "addr:housenumber": "44",
+        "addr:postcode": "RH6 8PQ",
+        "addr:street": "Knowles Road",
+        "craft": "cleaning",
+        "name": "Gutter and Patio Clean",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "phone": "+44 7480 271139",
+        "website": "https://gutterandpatioclean.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1830687,
+          51.1831486
+        ]
+      },
+      "id": "node/12364944200"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12784609934",
+        "addr:housenumber": "331",
+        "addr:street": "Bearwood Road",
+        "check_date": "2025-04-24",
+        "craft": "cleaning",
+        "email": "clean@maxwhit.co.uk",
+        "name": "MaxWhit Cleaning Supplies & Services",
+        "phone": "+44 121 439 8820",
+        "website": "https://www.maxwhit.co.uk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.969232,
+          52.4809527
+        ]
+      },
+      "id": "node/12784609934"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12829919011",
+        "addr:city": "Higher Bugle",
+        "addr:housenumber": "Unit 10",
+        "addr:postcode": "PL26 8RA",
+        "addr:street": "Rockhill Business Park",
+        "craft": "cleaning",
+        "email": "contact@cornwall-vacuums.co.uk",
+        "name": "Cornwall Vacuum Services",
+        "phone": "+44 1726 851333",
+        "website": "https://www.cornwall-vacuums.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.7952298,
+          50.3864218
+        ]
+      },
+      "id": "node/12829919011"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12829927681",
+        "addr:city": "Higher Bugle",
+        "addr:housenumber": "Unit 21A",
+        "addr:postcode": "PL26 8RA",
+        "addr:street": "Rockhill Business Park",
+        "contact:facebook": "https://www.facebook.com/newwaveproperty",
+        "craft": "cleaning",
+        "name": "New Wave Property Management",
+        "phone": "+44 7498 986029"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.7943881,
+          50.3874503
+        ]
+      },
+      "id": "node/12829927681"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12857814822",
+        "check_date": "2025-05-23",
+        "craft": "cleaning",
+        "name": "The Real House Maids Of Cheshire"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0645826,
+          53.4023355
+        ]
+      },
+      "id": "node/12857814822"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12896167923",
+        "craft": "cleaning",
+        "name": "Houseproud"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.1005537,
+          57.139955
+        ]
+      },
+      "id": "node/12896167923"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12908206030",
+        "craft": "cleaning",
+        "name": "Clean Shield"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2524161,
+          51.8503297
+        ]
+      },
+      "id": "node/12908206030"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12915315976",
+        "craft": "cleaning",
+        "email": "info@elansalesltd.co.uk",
+        "name": "Elan",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "phone": "+44800 313 4336",
+        "website": "https://scrubberdrierhire.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3607522,
+          50.9752344
+        ]
+      },
+      "id": "node/12915315976"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12945276431",
+        "addr:city": "Glasgow",
+        "addr:housenumber": "10",
+        "addr:postcode": "G31 2LL",
+        "addr:street": "Whitehill Street Lane",
+        "craft": "cleaning",
+        "name": "FCS Cleaning Services"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.218367,
+          55.8587363
+        ]
+      },
+      "id": "node/12945276431"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12985959320",
+        "addr:city": "Edinburgh",
+        "addr:housenumber": "15",
+        "addr:postcode": "EH5 1RS",
+        "addr:street": "New Broompark",
+        "craft": "cleaning",
+        "name": "Monkland Cleaning Services"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.2309871,
+          55.9809875
+        ]
+      },
+      "id": "node/12985959320"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12996522595",
+        "craft": "cleaning",
+        "name": "Intercleanse"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1650414,
+          51.1387232
+        ]
+      },
+      "id": "node/12996522595"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13004239154",
+        "addr:city": "St Georges",
+        "addr:postcode": "BS22 7XN",
+        "addr:street": "Station Road",
+        "craft": "cleaning",
+        "email": "sales@sweepingsolutionsltd.co.uk",
+        "name": "Sweeping Solutions",
+        "phone": "+44 1934 525512",
+        "website": "https://roadsweepers.net/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.8968368,
+          51.3628361
+        ]
+      },
+      "id": "node/13004239154"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13071790002",
+        "addr:city": "Cheltenham",
+        "addr:housenumber": "39-40",
+        "addr:street": "Lansdown Industrial Estate",
+        "craft": "cleaning",
+        "name": "Gooch Group / Cleaning Products UK",
+        "operator": "Gooch Group / Cleaning Products UK",
+        "website": "https://www.goochgroup.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.1009463,
+          51.8998864
+        ]
+      },
+      "id": "node/13071790002"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13094463734",
+        "check_date": "2025-08-24",
+        "contact:website": "http://www.cleanliving.co.uk/",
+        "craft": "cleaning",
+        "name": "Lean Living",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1278017,
+          51.4795817
+        ]
+      },
+      "id": "node/13094463734"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13233566562",
+        "craft": "cleaning",
+        "name": "Europest"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9630821,
+          54.6807796
+        ]
+      },
+      "id": "node/13233566562"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13235555192",
+        "addr:city": "London",
+        "addr:housename": "Telford Parade Mansions",
+        "addr:postcode": "SW2 4RG",
+        "addr:street": "Streatham Hill",
+        "craft": "cleaning",
+        "name": "JJJ Office & Commercial Cleaning",
+        "office": "company",
+        "official_name": "JJJ Office & Commercial Cleaning",
+        "opening_hours": "Mo-Su 09:00-19:00",
+        "website": "https://jjjcommercialcleaning.co.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1248717,
+          51.4418283
+        ]
+      },
+      "id": "node/13235555192"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13359294618",
+        "craft": "cleaning",
+        "name": "First Services FM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0419087,
+          51.4838191
+        ]
+      },
+      "id": "node/13359294618"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13456584228",
+        "craft": "cleaning",
+        "name": "Willis' Cleaning Services"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0494381,
+          53.2151269
+        ]
+      },
+      "id": "node/13456584228"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13662304740",
+        "addr:housenumber": "Unit 7",
+        "craft": "cleaning",
+        "name": "Supreme Carpet Care"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1912101,
+          51.8007773
+        ]
+      },
+      "id": "node/13662304740"
+    }
+  ]
+}
